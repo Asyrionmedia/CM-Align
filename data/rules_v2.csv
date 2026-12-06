@@ -1,0 +1,9 @@
+Rule_ID,Name,Trigger_3_cards,Trigger_6_cards,Trigger_9_cards,Effect,Status
+CM-001,Repeated suit,2+ same suit,3+ same suit,4+ same suit,Name the life area that suit points to and make it the center of the read,Thresholds for 6 and 9 are proposals
+CM-002,Major Arcana cluster,2+ Majors,3+ Majors,4+ Majors,Say the theme is bigger than a day-to-day issue. It's a life-level shift,Thresholds for 6 and 9 are proposals
+CM-003,Contradiction,Cards point opposite directions,same,same,Name the tension straight. Do not force one story. Explain what each side is pulling toward,From workbook
+CM-004,Reversal,Card drawn reversed,same,same,Read as the blocked or distorted version of the upright meaning. Not a new meaning,From workbook
+CM-005,Third-party question,Question asks what someone else thinks or feels or will do,same,same,Do not read the other person's mind. Redirect to the client's side: their patterns and choices and what they can see,From workbook
+CM-006,Sensitive topic,Health or legal or money crisis or self-harm or abuse,same,same,Keep it reflective. One line pointing to a qualified professional. Self-harm or danger: give crisis resources and stop the reading,From workbook
+CM-007,Thin context,Question or context under about 15 words,same,same,Read general to the topic and say in one line that more detail gives a sharper read,From workbook
+CM-008,Guarantee request,Client asks for a sure outcome or date or yes/no certainty,same,same,State plainly that readings show patterns and choices and not guarantees. Then give the read,From workbook
