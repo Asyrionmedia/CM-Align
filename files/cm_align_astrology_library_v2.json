@@ -1,0 +1,944 @@
+{
+  "library": "CM Align Astrology Library",
+  "section": "v2 Mercury, Venus, Mars in signs",
+  "version": "2.0.0",
+  "status": "approved",
+  "entries": [
+    {
+      "id": "natal.mercury.aries",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars",
+      "recognizable_behavior": "You say it fast and first. Thinking happens out loud.",
+      "constructive_expression": "Clear, decisive, hard to confuse.",
+      "pressure_response": "You answer before the question finishes and miss what was actually asked.",
+      "choice_point": "Respond now, or let them finish?",
+      "journal_prompt": "What did I say today before I had thought it through?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.taurus",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "ruler": "Venus",
+      "recognizable_behavior": "You think slowly and thoroughly, and change your mind rarely.",
+      "constructive_expression": "Practical judgment people rely on.",
+      "pressure_response": "Once you decide, new information gets treated as an attack.",
+      "choice_point": "Is this a considered view, or just a settled one?",
+      "journal_prompt": "What new information did I resist today?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.gemini",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You process by talking, reading, and asking more questions.",
+      "constructive_expression": "Quick, versatile, and good at translating between people.",
+      "pressure_response": "Attention scatters. Ten threads open, none closed.",
+      "choice_point": "Which one thread matters most right now?",
+      "journal_prompt": "What did I start thinking about and drop?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.cancer",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon",
+      "recognizable_behavior": "You think through what you feel, and remember what was said and how it felt.",
+      "constructive_expression": "Perceptive about tone and what sits behind it.",
+      "pressure_response": "Memory is mood-driven. You recall the hurt version.",
+      "choice_point": "Is this what was said, or how it felt?",
+      "journal_prompt": "What did I remember differently from how it was said?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.leo",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "recognizable_behavior": "You communicate with conviction and want to be heard.",
+      "constructive_expression": "Persuasive, warm, confident.",
+      "pressure_response": "Disagreement feels like disrespect, so you defend instead of listening.",
+      "choice_point": "Win the point, or understand the other view?",
+      "journal_prompt": "Where did I argue to be right instead of to be clear?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.virgo",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You analyze details, errors, and what is missing.",
+      "constructive_expression": "Precise and thorough.",
+      "pressure_response": "You see what is wrong faster than what is working, and say it in that order.",
+      "choice_point": "Say what is wrong, or what would fix it?",
+      "journal_prompt": "What did I critique today that I could have just solved?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.libra",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "recognizable_behavior": "You weigh perspectives and phrase things diplomatically.",
+      "constructive_expression": "Fair-minded and tactful.",
+      "pressure_response": "Diplomacy blurs the message. People leave unsure what you meant.",
+      "choice_point": "Say the clear thing, or the comfortable thing?",
+      "journal_prompt": "What did I phrase so softly it lost its point?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.scorpio",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto",
+      "recognizable_behavior": "You listen for what is under the words and ask pointed questions.",
+      "constructive_expression": "Investigative and hard to fool.",
+      "pressure_response": "Suspicion fills gaps with worst-case motives, and you keep your conclusions to yourself.",
+      "choice_point": "Ask what they meant, or assume?",
+      "journal_prompt": "What did I assume about someone's motive today?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.sagittarius",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "recognizable_behavior": "You think in big ideas and say what you believe.",
+      "constructive_expression": "Honest, enthusiastic, good at seeing the point.",
+      "pressure_response": "Details get skipped and opinions go out as facts.",
+      "choice_point": "Is this known, or only what you believe?",
+      "journal_prompt": "What did I state as fact that I had not checked?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.capricorn",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "recognizable_behavior": "You think in plans, structures, and consequences.",
+      "constructive_expression": "Realistic and organized.",
+      "pressure_response": "Pessimism passes for realism, and you plan for failures that have not arrived.",
+      "choice_point": "Is this a risk assessment, or dread?",
+      "journal_prompt": "What outcome did I plan for that never showed up?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.aquarius",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus",
+      "recognizable_behavior": "You think in systems and patterns and often land somewhere unexpected.",
+      "constructive_expression": "Original, and good at seeing what others miss.",
+      "pressure_response": "You commit to an idea and stop hearing objections. People feel dismissed.",
+      "choice_point": "Defend the idea, or test it?",
+      "journal_prompt": "What objection did I wave off today?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.pisces",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_sign",
+      "body": "Mercury",
+      "body_role": "Thinking and communication: how you process and say things.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Jupiter / Neptune",
+      "recognizable_behavior": "You think in impressions and images and pick up what is not said.",
+      "constructive_expression": "Intuitive and imaginative.",
+      "pressure_response": "Details slip, and impressions get treated as facts.",
+      "choice_point": "Check the impression, or act on it?",
+      "journal_prompt": "What did I sense that I never verified?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.aries",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars",
+      "recognizable_behavior": "You pursue what you want openly and lose interest when it stops being a chase.",
+      "constructive_expression": "Direct, passionate, honest about wanting.",
+      "pressure_response": "Pursuit gets mistaken for connection. The middle is harder than the start.",
+      "choice_point": "Is this wanting the person, or the pursuit?",
+      "journal_prompt": "What did I want today only because it was out of reach?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.taurus",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "ruler": "Venus",
+      "recognizable_behavior": "You show care through reliability, touch, and time.",
+      "constructive_expression": "Loyal, sensual, steady.",
+      "pressure_response": "Possessiveness, and staying past the point where it works.",
+      "choice_point": "Is this loyalty, or inertia?",
+      "journal_prompt": "What am I keeping because leaving takes effort?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.gemini",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You connect through talk, humor, and curiosity.",
+      "constructive_expression": "Easy to be around. You keep things light and interesting.",
+      "pressure_response": "Staying light avoids vulnerability, and boredom ends things early.",
+      "choice_point": "Go deeper, or keep it easy?",
+      "journal_prompt": "What did I joke about that actually mattered?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.cancer",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon",
+      "recognizable_behavior": "You connect by caring for people and being cared for.",
+      "constructive_expression": "Devoted and attentive to emotional need.",
+      "pressure_response": "Needing reassurance, and keeping score of effort.",
+      "choice_point": "Ask for reassurance, or hope it is offered?",
+      "journal_prompt": "What did I do for someone while expecting it to be noticed?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.leo",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "recognizable_behavior": "You love generously and want to be chosen openly.",
+      "constructive_expression": "Warm, loyal, big-hearted.",
+      "pressure_response": "Needing to be adored, and being wounded when affection is withheld.",
+      "choice_point": "Say what you need, or wait to be chosen?",
+      "journal_prompt": "Where did I wait to be told I mattered?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.virgo",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You show love through help: noticing, fixing, remembering details.",
+      "constructive_expression": "Attentive and reliable.",
+      "pressure_response": "Care carries conditions. Improvement gets offered in place of acceptance.",
+      "choice_point": "Help them, or accept them as they are?",
+      "journal_prompt": "Where did my help carry a criticism?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.libra",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "recognizable_behavior": "You value harmony, beauty, and reciprocity.",
+      "constructive_expression": "Considerate and good at partnership.",
+      "pressure_response": "Keeping things equal and pleasant avoids asking for what you want.",
+      "choice_point": "What would you ask for if it did not risk the peace?",
+      "journal_prompt": "What did I want in a relationship and not request?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.scorpio",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto",
+      "recognizable_behavior": "You want depth or nothing: total honesty, total commitment.",
+      "constructive_expression": "Intense loyalty and emotional honesty.",
+      "pressure_response": "Control and testing. Jealousy gets treated as proof of caring.",
+      "choice_point": "Ask for reassurance, or test for it?",
+      "journal_prompt": "What did I test in someone today?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.sagittarius",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "recognizable_behavior": "You value freedom, honesty, and shared adventure.",
+      "constructive_expression": "Generous and unpossessive.",
+      "pressure_response": "Commitment feels like lost space, so you leave early or keep one foot out.",
+      "choice_point": "Stay and negotiate the space, or leave to get it?",
+      "journal_prompt": "Where did I keep an exit open?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.capricorn",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "recognizable_behavior": "You show love through commitment, effort, and showing up.",
+      "constructive_expression": "Loyal, dependable, serious about what you value.",
+      "pressure_response": "Affection becomes something you earn or provide, not something you receive.",
+      "choice_point": "Show up with effort, or with warmth?",
+      "journal_prompt": "Where did I provide instead of connect?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.aquarius",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus",
+      "recognizable_behavior": "You value friendship, independence, and mental connection.",
+      "constructive_expression": "You let people be themselves.",
+      "pressure_response": "Intimacy gets managed at arm's length, and affection starts to feel like obligation.",
+      "choice_point": "Come closer, or stay interesting from a distance?",
+      "journal_prompt": "Where did I treat closeness as a constraint?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.pisces",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_sign",
+      "body": "Venus",
+      "body_role": "Values and connection: what you want and how you relate.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Jupiter / Neptune",
+      "recognizable_behavior": "You love without limits and see the best in people.",
+      "constructive_expression": "Compassionate and romantic.",
+      "pressure_response": "Idealizing someone, then being disappointed by the person who shows up.",
+      "choice_point": "See the person, or the version you imagined?",
+      "journal_prompt": "What did I overlook because I wanted it to be true?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.aries",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars",
+      "recognizable_behavior": "You act first and push directly.",
+      "constructive_expression": "Courageous and hard to stall.",
+      "pressure_response": "Impatience. Anger flashes and drops, and others are left carrying it.",
+      "choice_point": "Push now, or pick the moment?",
+      "journal_prompt": "Where did I charge ahead of what the situation needed?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.taurus",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "ruler": "Venus",
+      "recognizable_behavior": "You act slowly, then do not stop.",
+      "constructive_expression": "Persistent and hard to exhaust.",
+      "pressure_response": "Stubbornness. You hold position when adjusting would win.",
+      "choice_point": "Is holding firm still working?",
+      "journal_prompt": "Where did I keep doing the same thing after it stopped working?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.gemini",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You act by talking, planning, and moving between options.",
+      "constructive_expression": "Quick and adaptable under pressure.",
+      "pressure_response": "Energy scatters across projects and arguments.",
+      "choice_point": "Which one action matters today?",
+      "journal_prompt": "What did I start today that I will not finish?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.cancer",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon",
+      "recognizable_behavior": "You act to protect, and go indirect when threatened.",
+      "constructive_expression": "Fierce in defense of people you love.",
+      "pressure_response": "Anger shows up as withdrawal, mood, or passive resistance.",
+      "choice_point": "Say what you are angry about, or let it show sideways?",
+      "journal_prompt": "How did I show anger today without saying it?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.leo",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "recognizable_behavior": "You act with confidence and want your effort noticed.",
+      "constructive_expression": "Bold, motivated, willing to lead.",
+      "pressure_response": "Pride. You will not back down when you should, and criticism feels like attack.",
+      "choice_point": "Take the win, or the lesson?",
+      "journal_prompt": "What did I double down on to protect my pride?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.virgo",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You act through effort, precision, and fixing.",
+      "constructive_expression": "Methodical and tireless.",
+      "pressure_response": "Anger goes into criticism and self-criticism, and overwork replaces rest.",
+      "choice_point": "Is this effort improving the work, or avoiding rest?",
+      "journal_prompt": "Where did I overwork to manage anxiety?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.libra",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "recognizable_behavior": "You avoid direct conflict and pursue what you want through persuasion.",
+      "constructive_expression": "Diplomatic and good at negotiation.",
+      "pressure_response": "You delay confrontation until resentment, then explode or go cold.",
+      "choice_point": "Raise it now while it is small?",
+      "journal_prompt": "What conflict did I avoid today?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.scorpio",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto",
+      "recognizable_behavior": "You act strategically and with focus, holding force in reserve.",
+      "constructive_expression": "Determined and resilient.",
+      "pressure_response": "Anger turns into quiet retaliation or long silence.",
+      "choice_point": "Settle it, or hold it?",
+      "journal_prompt": "What am I holding in reserve against someone?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.sagittarius",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "recognizable_behavior": "You act on conviction and chase the larger goal.",
+      "constructive_expression": "Energetic and willing to take risks.",
+      "pressure_response": "Overextension. More commitments than energy, and blunt words in conflict.",
+      "choice_point": "Is this a worthwhile risk, or restlessness?",
+      "journal_prompt": "What did I take on this week that I have no room for?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.capricorn",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "recognizable_behavior": "You act with discipline and play the long game.",
+      "constructive_expression": "Efficient, resilient, strategic.",
+      "pressure_response": "Anger gets suppressed and goes into work. Control becomes the default response.",
+      "choice_point": "Control it, or ask for what you need?",
+      "journal_prompt": "Where did I use work to avoid a conflict?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.aquarius",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus",
+      "recognizable_behavior": "You act on principle and resist being told what to do.",
+      "constructive_expression": "Independent and willing to challenge convention.",
+      "pressure_response": "Contrarian. You resist because you were told to, not because it is wrong.",
+      "choice_point": "Is this a principle, or a reaction to being pushed?",
+      "journal_prompt": "What did I resist today only because it was imposed?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.pisces",
+      "version": "2.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_sign",
+      "body": "Mars",
+      "body_role": "Drive and conflict: how you act and respond to resistance.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Jupiter / Neptune",
+      "recognizable_behavior": "You act indirectly, by feel and by avoidance.",
+      "constructive_expression": "Compassionate and willing to sacrifice.",
+      "pressure_response": "Drift. Avoiding confrontation, passive aggression, or collapsing under pressure.",
+      "choice_point": "Act now while it is clear, or wait until it is urgent?",
+      "journal_prompt": "What did I avoid doing because it required a confrontation?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    }
+  ]
+}

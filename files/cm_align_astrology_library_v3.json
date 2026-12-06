@@ -1,0 +1,1268 @@
+{
+  "library": "CM Align Astrology Library",
+  "section": "v3 Sun, Moon, Mercury, Venus, Mars in houses",
+  "version": "3.0.0",
+  "status": "approved",
+  "entries": [
+    {
+      "id": "natal.sun.house1",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "recognizable_behavior": "You build identity through how you start things and present yourself.",
+      "choice_point": "Are you showing who you are, or who people expect?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.sun.house2",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "recognizable_behavior": "Your sense of worth ties to what you earn, own, and can rely on.",
+      "choice_point": "Is your value in what you have, or in what you can do?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.sun.house3",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 3,
+      "house_domain": "Communication, siblings, short trips, daily learning",
+      "recognizable_behavior": "You find yourself through talking, learning, and the people near you.",
+      "choice_point": "Say what you think, or what keeps things easy?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.sun.house4",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "recognizable_behavior": "Home and family are where your identity forms and where you feel most yourself.",
+      "choice_point": "Are you building a home, or defending the one you came from?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.sun.house5",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "recognizable_behavior": "You need to make something and enjoy it without justifying it.",
+      "choice_point": "What would you make if nobody evaluated it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.sun.house6",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "recognizable_behavior": "You get identity from competence and routine.",
+      "choice_point": "Is the routine serving you, or are you serving it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.sun.house7",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 7,
+      "house_domain": "Partnerships and committed one-to-one relationships",
+      "recognizable_behavior": "You learn who you are through other people.",
+      "choice_point": "What do you want from this person, apart from what they want from you?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.sun.house8",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, debt, and loss",
+      "recognizable_behavior": "You are shaped by what you share, owe, and lose.",
+      "choice_point": "What are you willing to trust someone with?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.sun.house9",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 9,
+      "house_domain": "Belief, long-distance travel, higher learning, and meaning",
+      "recognizable_behavior": "You need beliefs and experiences big enough to grow into.",
+      "choice_point": "What would you do if you stopped needing to be right?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.sun.house10",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 10,
+      "house_domain": "Career, public role, and reputation",
+      "recognizable_behavior": "You are drawn to a visible role and to being known for something.",
+      "choice_point": "Is this the reputation you want, or the one you fell into?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.sun.house11",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 11,
+      "house_domain": "Community, friendships, and long-term hopes",
+      "recognizable_behavior": "You find yourself through groups and shared goals.",
+      "choice_point": "Which group makes you more yourself, and which makes you smaller?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.sun.house12",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "sun_in_house",
+      "body": "Sun",
+      "body_role": "Identity expressed through this area of life.",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, hidden patterns, and the unseen",
+      "recognizable_behavior": "Your identity develops privately, and others may not see it.",
+      "choice_point": "What are you working on that nobody knows about?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house1",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "recognizable_behavior": "Your mood shows. People read how you feel before you speak.",
+      "choice_point": "Let it show, or manage the first impression?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house2",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "recognizable_behavior": "Security depends on money and possessions, and spending follows mood.",
+      "choice_point": "Is this purchase about need, or about feeling?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house3",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 3,
+      "house_domain": "Communication, siblings, short trips, daily learning",
+      "recognizable_behavior": "You settle by talking things through and staying in touch with people nearby.",
+      "choice_point": "Reach out, or wait to be contacted?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house4",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "recognizable_behavior": "Home is your emotional base and you need it to feel safe.",
+      "choice_point": "What does home need to be for you to rest?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house5",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "recognizable_behavior": "You need play and affection to feel emotionally fed.",
+      "choice_point": "What makes you feel alive, apart from doing well?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house6",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "recognizable_behavior": "Routines settle you, and stress shows up in your body and habits.",
+      "choice_point": "What does your routine need to include for you to stand it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house7",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 7,
+      "house_domain": "Partnerships and committed one-to-one relationships",
+      "recognizable_behavior": "You settle through close partnership and feel unsteady without it.",
+      "choice_point": "Are you with someone for the connection, or to avoid being alone?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house8",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, debt, and loss",
+      "recognizable_behavior": "Emotions run deep and private, and trust is high-stakes.",
+      "choice_point": "Who has earned the unedited version?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house9",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 9,
+      "house_domain": "Belief, long-distance travel, higher learning, and meaning",
+      "recognizable_behavior": "You settle through meaning, travel, and a larger view.",
+      "choice_point": "Are you moving toward something, or away from something?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house10",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 10,
+      "house_domain": "Career, public role, and reputation",
+      "recognizable_behavior": "Your emotional life is on display through work, and public roles can drain you.",
+      "choice_point": "How much of what you feel do you carry into work?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house11",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 11,
+      "house_domain": "Community, friendships, and long-term hopes",
+      "recognizable_behavior": "You settle in friendships and groups and need to belong.",
+      "choice_point": "Who do you not have to perform for?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.moon.house12",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "moon_in_house",
+      "body": "Moon",
+      "body_role": "Emotional needs expressed through this area of life.",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, hidden patterns, and the unseen",
+      "recognizable_behavior": "You need solitude and hold feelings others do not see.",
+      "choice_point": "When did you last rest without guilt?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house1",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "recognizable_behavior": "You come across as quick, curious, and talkative.",
+      "choice_point": "Say it, or think about it first?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house2",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "recognizable_behavior": "You think about money and earn through skills, words, and ideas.",
+      "choice_point": "What is your thinking worth, and have you charged for it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house3",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 3,
+      "house_domain": "Communication, siblings, short trips, daily learning",
+      "recognizable_behavior": "Your mind is active, and you stay in contact with neighbors, siblings, and your own thoughts.",
+      "choice_point": "Which conversation would help you most?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house4",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "recognizable_behavior": "You think and talk about family and the past, and process at home.",
+      "choice_point": "What family story are you still repeating?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house5",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "recognizable_behavior": "You express yourself with wit, writing, and play.",
+      "choice_point": "What would you write if nobody read it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house6",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "recognizable_behavior": "You plan and organize, and overthink details and health.",
+      "choice_point": "Is this a plan, or a worry?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house7",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 7,
+      "house_domain": "Partnerships and committed one-to-one relationships",
+      "recognizable_behavior": "You think through other people and need someone to talk to.",
+      "choice_point": "Are you asking for their view, or for agreement?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house8",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, debt, and loss",
+      "recognizable_behavior": "You research, probe, and think about what is hidden.",
+      "choice_point": "Which question are you avoiding asking?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house9",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 9,
+      "house_domain": "Belief, long-distance travel, higher learning, and meaning",
+      "recognizable_behavior": "You think in big ideas, travel, and beliefs.",
+      "choice_point": "What belief have you not tested?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house10",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 10,
+      "house_domain": "Career, public role, and reputation",
+      "recognizable_behavior": "You communicate for a living or are known for how you talk.",
+      "choice_point": "What do you want to be known for saying?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house11",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 11,
+      "house_domain": "Community, friendships, and long-term hopes",
+      "recognizable_behavior": "You think best in groups and networks.",
+      "choice_point": "Who challenges your thinking?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mercury.house12",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mercury_in_house",
+      "body": "Mercury",
+      "body_role": "Thinking and communication expressed through this area of life.",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, hidden patterns, and the unseen",
+      "recognizable_behavior": "You think privately and worry, and ideas show up in solitude.",
+      "choice_point": "Which thought do you replay at night?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house1",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "recognizable_behavior": "You come across as charming and want to be liked.",
+      "choice_point": "Be liked, or be clear?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house2",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "recognizable_behavior": "You value comfort, money, and quality, and spend on what pleases you.",
+      "choice_point": "What do you value enough to pay for?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house3",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 3,
+      "house_domain": "Communication, siblings, short trips, daily learning",
+      "recognizable_behavior": "You connect through conversation and everyday closeness.",
+      "choice_point": "Who do you actually talk to?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house4",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "recognizable_behavior": "You want a beautiful, peaceful home and warm family ties.",
+      "choice_point": "What would make home feel safe, not just look good?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house5",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "recognizable_behavior": "You love romance, play, and creative expression.",
+      "choice_point": "What brings you pleasure without a goal?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house6",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "recognizable_behavior": "You show love through daily service and care at work.",
+      "choice_point": "Where does your care go unnoticed?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house7",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 7,
+      "house_domain": "Partnerships and committed one-to-one relationships",
+      "recognizable_behavior": "You are drawn to partnership and value harmony in it.",
+      "choice_point": "What do you need from a partner that you have not asked for?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house8",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, debt, and loss",
+      "recognizable_behavior": "You attract intensity, shared money, and deep bonds.",
+      "choice_point": "What does closeness require that you have not offered?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house9",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 9,
+      "house_domain": "Belief, long-distance travel, higher learning, and meaning",
+      "recognizable_behavior": "You love learning, travel, and people from other places.",
+      "choice_point": "Is this attraction to a person, or to what they represent?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house10",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 10,
+      "house_domain": "Career, public role, and reputation",
+      "recognizable_behavior": "You are liked at work and attract public approval.",
+      "choice_point": "Do you want approval, or respect?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house11",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 11,
+      "house_domain": "Community, friendships, and long-term hopes",
+      "recognizable_behavior": "You make friends easily and love community.",
+      "choice_point": "Which friendships are mutual?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.venus.house12",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "venus_in_house",
+      "body": "Venus",
+      "body_role": "Values and connection expressed through this area of life.",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, hidden patterns, and the unseen",
+      "recognizable_behavior": "You love quietly, privately, or secretly.",
+      "choice_point": "What are you not admitting you want?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house1",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "recognizable_behavior": "You act directly and can come across as forceful.",
+      "choice_point": "Lead with energy, or with consideration?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house2",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "recognizable_behavior": "You work hard for money and defend what you have.",
+      "choice_point": "Are you earning, or proving?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house3",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 3,
+      "house_domain": "Communication, siblings, short trips, daily learning",
+      "recognizable_behavior": "You speak sharply and quickly, and argue to think.",
+      "choice_point": "Debate, or discuss?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house4",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "recognizable_behavior": "There is tension at home and a drive to build or defend a base.",
+      "choice_point": "What are you defending at home?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house5",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "recognizable_behavior": "You bring intensity to romance, sport, and creative work.",
+      "choice_point": "Compete, or play?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house6",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "recognizable_behavior": "You push hard at work and risk burnout.",
+      "choice_point": "What pace can you sustain?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house7",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 7,
+      "house_domain": "Partnerships and committed one-to-one relationships",
+      "recognizable_behavior": "Conflict shows up in partnership. You attract or provoke strong personalities.",
+      "choice_point": "Fight the person, or the problem?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house8",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, debt, and loss",
+      "recognizable_behavior": "Intense drive in intimacy and shared resources. Power struggles are possible.",
+      "choice_point": "Who has leverage, and are you using it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house9",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 9,
+      "house_domain": "Belief, long-distance travel, higher learning, and meaning",
+      "recognizable_behavior": "You fight for your beliefs and chase far-off goals.",
+      "choice_point": "Convince, or convert?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house10",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 10,
+      "house_domain": "Career, public role, and reputation",
+      "recognizable_behavior": "You are ambitious and push to lead in your career.",
+      "choice_point": "Is this ambition yours?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house11",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 11,
+      "house_domain": "Community, friendships, and long-term hopes",
+      "recognizable_behavior": "You push for group causes and may clash with friends.",
+      "choice_point": "Which cause do you want to carry?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.mars.house12",
+      "version": "3.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "mars_in_house",
+      "body": "Mars",
+      "body_role": "Drive and conflict expressed through this area of life.",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, hidden patterns, and the unseen",
+      "recognizable_behavior": "Anger and drive are hidden and may act unseen or against yourself.",
+      "choice_point": "What are you holding in that needs saying?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    }
+  ]
+}

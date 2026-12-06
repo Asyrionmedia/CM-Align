@@ -1,0 +1,15 @@
+{
+  "name": "cm-align",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CM Align — a tarot and astrology reading tool with Stripe card payments, runnable locally in Node and hosted as a Cloudflare Worker.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node deploy/build.js",
+    "test": "node tests/run-all.js"
+  },
+  "engines": {
+    "node": ">=24.22.1"
+  }
+}

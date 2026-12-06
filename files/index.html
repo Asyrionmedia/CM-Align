@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CM Align — Ask, Read, Track Your Sky</title>
+<style>
+  :root{
+    --bg:#10261F; --bg-deep:#0A1613;
+    --card:#16352B; --raise:#1D4235; --field:#122C23; --sky:#0A1613;
+    --text:#EDE6D6; --muted:#A9B5A8; --line:#3B5A4D;
+    --accent:#D9A441; --accent-hi:#E7B65C; --accent-ink:#0A1613;
+    --dim:#7C8B7E; --radius:14px;
+    --ink:var(--text); --mid:var(--muted); --paper:var(--bg);
+    --good:#8FD3AE; --warn:#E3B583; --bad:#EE9AA2;
+  }
+  ::selection{background:var(--accent);color:var(--accent-ink)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);color:var(--ink);
+    background-image:linear-gradient(180deg,var(--bg) 0%,var(--bg-deep) 100%);
+    background-attachment:fixed;border-top:2px solid var(--accent);
+    font:16px/1.55 ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  header{border-bottom:1px solid var(--line);padding:18px 24px;background:var(--card);
+    display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+  header h1{margin:0;font-size:18px;letter-spacing:.02em;font-weight:600;
+    font-family:Georgia,"Times New Roman",serif;display:flex;align-items:center}
+  header h1::before{content:"";width:3px;height:15px;background:var(--accent);
+    display:inline-block;margin-right:9px}
+  header p{margin:0;color:var(--mid);font-size:13px}
+  nav{display:flex;gap:6px;padding:12px 24px 0;border-bottom:1px solid var(--line);background:var(--card);
+    flex-wrap:wrap}
+  header,nav{padding-left:max(24px,calc((100% - 980px) / 2));
+    padding-right:max(24px,calc((100% - 980px) / 2))}
+  .tab{font:inherit;font-size:14px;padding:8px 14px;border:1px solid transparent;border-bottom:none;
+    border-radius:7px 7px 0 0;background:none;color:var(--mid);cursor:pointer;margin-bottom:-1px}
+  .tab:hover{color:var(--ink)}
+  .tab.active{background:var(--paper);border-color:var(--line);color:var(--ink);font-weight:600}
+  @media(max-width:430px){
+    nav{gap:2px;padding-top:8px}
+    .tab{font-size:12px;padding:7px 8px}
+    .tab .pill{font-size:9px;padding:1px 5px;margin-left:2px}
+  }
+  .count{color:var(--mid);font-weight:400}
+  .pill{display:inline-block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;
+    padding:2px 7px;border-radius:20px;background:rgba(217,164,65,.16);color:var(--accent);font-weight:700;
+    vertical-align:1px;margin-left:4px}
+  main{padding:24px;max-width:980px;margin:0 auto}
+  .panel{display:none}
+  .panel.active{display:block}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  label,.lbl{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;
+    color:var(--mid);margin:0 0 6px;font-weight:600}
+  input,select,textarea{width:100%;padding:10px;border:1px solid var(--line);
+    border-radius:6px;background:var(--field);font:inherit;font-size:14px;color:var(--ink)}
+  textarea{min-height:96px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+  .field{margin-bottom:16px}
+  .hint{font-size:12px;color:var(--mid);margin-top:6px;line-height:1.45}
+  .price{font-size:13px;color:var(--mid);margin-top:8px}
+  .price b{color:var(--ink);font-weight:600}
+  button{font:inherit;font-size:14px;border-radius:6px;cursor:pointer;padding:10px 14px;border:1px solid var(--ink)}
+  .primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+  .primary:hover{background:var(--accent-hi)}
+  .ghost{background:transparent;color:var(--ink)}
+  .ghost:hover{background:var(--raise)}
+  button:disabled{opacity:.45;cursor:default}
+  .submit{margin-top:4px}
+  .errors{border:1px solid rgba(238,154,162,.32);background:rgba(238,154,162,.08);color:var(--bad);border-radius:6px;
+    padding:10px 14px;font-size:14px;margin-bottom:16px;display:none}
+  .errors.show{display:block}
+  .errors ul{margin:4px 0 0;padding-left:18px}
+  .receipt{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 20px;
+    margin-bottom:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .receipt div span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mid)}
+  .receipt div strong{font-weight:600;font-size:14px;word-break:break-word}
+  .out{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:26px 30px;
+    font-size:15px;line-height:1.62}
+  .out.veiled{visibility:hidden}
+  .out h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);
+    margin:26px 0 8px;font-weight:700;border-bottom:1px solid var(--line);padding-bottom:5px}
+  .out h2:first-child{margin-top:0}
+  .out p{margin:0 0 12px}
+  .out ul{margin:0 0 12px;padding-left:20px}
+  .out li{margin-bottom:6px}
+  .out .cards{font-size:14px;color:var(--mid);white-space:pre-wrap;line-height:1.7}
+  .out .assump{font-style:italic;color:var(--mid);font-size:14px}
+  .out .footer{font-size:13px;color:var(--mid);border-top:1px solid var(--line);padding-top:12px;margin-top:24px}
+  .out .closing{font-size:14px;font-weight:600;color:var(--accent)}
+  .out .stop{border-left:3px solid var(--bad);padding-left:14px}
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 22px}
+  .toolbar .tag{font-size:12px;padding:3px 9px;border-radius:20px;border:1px solid var(--line);
+    background:transparent;color:var(--mid)}
+  table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);
+    border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mid);background:var(--raise)}
+  tr:last-child td{border-bottom:none}
+  td.q{max-width:280px;color:var(--mid)}
+  .rowbtn{padding:5px 10px;font-size:13px;border-radius:5px}
+  .empty{color:var(--mid);font-size:14px;max-width:520px;line-height:1.6}
+  .toolbar input{max-width:340px}
+  .logNote{font-size:12px;color:var(--mid);margin-top:14px;max-width:560px;line-height:1.5}
+  .mono{font-variant-numeric:tabular-nums}
+  .sr{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden}
+
+  /* ---------- ask ---------- */
+  .askHead{margin-bottom:22px}
+  .askHead h2{margin:0 0 6px;font-size:24px;font-family:Georgia,"Times New Roman",serif;font-weight:600}
+  .askHead p{margin:0;color:var(--mid);font-size:14px;max-width:520px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{background:var(--card);border:1px solid var(--line);color:var(--mid);padding:8px 16px;border-radius:20px;font-size:14px}
+  .chip:hover{border-color:var(--accent);color:var(--ink)}
+  .chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  @media(max-width:720px){.tiers{grid-template-columns:1fr}}
+  .tier{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;cursor:pointer}
+  .tier .tname{display:block;font-weight:600;font-size:14px}
+  .tier .tmeta{display:block;color:var(--mid);font-size:12px;margin-top:3px;line-height:1.4}
+  .tier .tprice{display:block;font-size:12px;color:var(--accent);font-weight:700;margin-top:7px;letter-spacing:.04em}
+  .tier.on{background:var(--card);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+  .check{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:var(--mid);
+    text-transform:none;letter-spacing:0;font-weight:400;margin:0 0 18px;cursor:pointer;line-height:1.45}
+  .check input{width:auto;margin-top:3px;flex:0 0 auto}
+  .banner{border:1px solid var(--line);background:var(--card);color:var(--mid);border-radius:8px;
+    padding:11px 14px;font-size:13px;line-height:1.5;margin-bottom:16px}
+  .banner.warn{background:rgba(227,181,131,.10);border-color:rgba(227,181,131,.30);color:var(--warn)}
+  .banner.bad{background:rgba(238,154,162,.08);border-color:rgba(238,154,162,.32);color:var(--bad)}
+  .tag.paid{color:var(--good);border-color:rgba(143,211,174,.32);background:rgba(143,211,174,.10);font-weight:600}
+  .payline{font-size:12px;color:var(--mid);margin-top:8px;line-height:1.5}
+
+  /* ---------- delivery + rating ---------- */
+  .delivery{display:none;border:1px solid var(--line);background:var(--card);border-radius:8px;
+    padding:18px 20px;margin-bottom:16px}
+  .delivery.on{display:block}
+  .dhead{font-size:14px;font-weight:600;display:flex;align-items:center;gap:10px}
+  .dhead .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 1.1s infinite}
+  @keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+  .dsteps{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:12px;color:var(--dim)}
+  .dsteps span.done{color:var(--good)}
+  .rate{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 0;
+    border-top:1px solid var(--line);padding-top:16px}
+  .rateLabel{font-size:13px;color:var(--mid)}
+  .stars{display:flex;gap:2px}
+  .star{background:none;border:none;font-size:20px;line-height:1;padding:2px 3px;color:var(--line);cursor:pointer}
+  .star:hover,.star.on{color:var(--accent)}
+  #rateNote{font-size:12px;color:var(--good)}
+
+  /* ---------- astrology ---------- */
+  .freebar{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;
+    font-size:13px;color:var(--mid);margin-bottom:20px;line-height:1.5}
+  .freebar b{color:var(--ink)}
+  .astroHead{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;
+    margin-bottom:16px}
+  .astroHead h2{margin:0;font-size:24px;font-family:Georgia,"Times New Roman",serif;font-weight:600}
+  .astroHead .sub{font-size:13px;color:var(--mid);margin-top:2px}
+  .bookbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+  .bookbar select{width:auto;min-width:180px}
+  .bigthree{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+  @media(max-width:720px){.bigthree{grid-template-columns:1fr}}
+  .bgcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .bgcard .role{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);font-weight:700}
+  .bgcard .sign{font-size:19px;font-family:Georgia,serif;margin:3px 0 2px}
+  .bgcard .glyph{color:var(--accent);margin-right:6px}
+  .bgcard .deg{font-size:12px;color:var(--mid)}
+  .bgcard .note{font-size:12px;color:var(--mid);margin-top:7px;line-height:1.45}
+  .chartGrid{display:grid;grid-template-columns:minmax(260px,1fr) minmax(260px,1fr);gap:18px;align-items:start}
+  @media(max-width:820px){.chartGrid{grid-template-columns:1fr}}
+  .wheelBox{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+  .ptable{font-size:13px}
+  .ptable th,.ptable td{padding:7px 9px}
+  .ptable td.g{color:var(--accent);font-size:15px;width:26px;text-align:center}
+  .ptable td.rx{color:var(--bad);font-size:11px}
+  .skycard{background:var(--sky);color:var(--ink);border-top:2px solid var(--accent);
+    border-radius:12px;padding:18px 20px;margin:20px 0}
+  .skycard h3{margin:0 0 12px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .skygrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:14px}
+  .skygrid .k{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .skygrid .v{font-size:16px;margin-top:2px}
+  .skygrid .v small{font-size:11px;color:#C3CFC0;display:block;margin-top:2px}
+  .strip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:16px 0 4px}
+  @media(max-width:720px){.strip{grid-template-columns:repeat(4,1fr)}}
+  .day{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 8px;text-align:center}
+  .day .dow{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--mid)}
+  .day .mg{font-size:18px;color:var(--accent);margin:3px 0 1px}
+  .day .ms{font-size:11px;line-height:1.3}
+  .day .ph{font-size:10px;color:var(--mid);margin-top:3px}
+  .aspList{display:flex;flex-direction:column;gap:6px;font-size:13px}
+  .asp{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+  .asp:last-child{border-bottom:none}
+  .asp .orb{color:var(--mid);font-size:12px;font-variant-numeric:tabular-nums}
+  .asp.easy .glyph{color:var(--good)}
+  .asp.tense .glyph{color:var(--bad)}
+  .asp .glyph{color:var(--mid);margin-right:6px}
+  .noteBox{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;
+    font-size:13px;color:var(--mid);line-height:1.5;margin-top:10px}
+  .journalForm{display:grid;grid-template-columns:150px 1fr auto;gap:10px;align-items:end}
+  @media(max-width:720px){.journalForm{grid-template-columns:1fr}}
+  .entries{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+  .entry{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 13px;font-size:13px}
+  .entry .meta{font-size:11px;color:var(--mid);letter-spacing:.03em;margin-bottom:3px}
+  .entry .mood{font-weight:600;text-transform:capitalize}
+  .entry .del{float:right;background:none;border:none;color:var(--mid);font-size:11px;padding:0;cursor:pointer;text-decoration:underline}
+  .sectionTitle{margin:26px 0 10px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--mid);font-weight:700;border-bottom:1px solid var(--line);padding-bottom:5px}
+  .setup{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;max-width:620px}
+  .setup h2{margin:0 0 4px;font-size:22px;font-family:Georgia,serif;font-weight:600}
+  .setup p{margin:0 0 18px;font-size:13px;color:var(--mid)}
+  .setup .row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+  @media(max-width:720px){.setup .row3{grid-template-columns:1fr}}
+  .approx{color:var(--warn);font-size:12px}
+  .clearfix::after{content:"";display:table;clear:both}
+
+  /* ---------- the dispatch: editorial, ruled, no cards ---------- */
+  #view-astro{max-width:920px;margin:0 auto}
+  #view-astro .freebar{border:none;border-top:1px solid var(--ink);border-radius:0;background:none;
+    padding:10px 0 0;margin-bottom:24px;font-size:12px}
+  .dispatch{padding-bottom:4px}
+  .dispatch .eyebrow{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);font-weight:700}
+  .dispatch h2{margin:14px 0 0;font-family:Georgia,"Times New Roman",serif;font-weight:400;
+    font-size:clamp(28px,4.2vw,42px);line-height:1.08;letter-spacing:-.015em;max-width:24ch}
+  .dispatch .facts{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:18px;padding:9px 0;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mid)}
+  .dispatch .facts b{font-weight:400;font-size:13px;color:var(--ink);margin-right:4px}
+  .dispatch .read{font-size:15px;line-height:1.62;margin:16px 0 0;max-width:62ch}
+  .pairs{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:20px;border-top:1px solid var(--line)}
+  @media(max-width:620px){.pairs{grid-template-columns:1fr}}
+  .pair{padding:12px 18px 2px 0}
+  .pair + .pair{border-left:1px solid var(--line);padding-left:18px}
+  @media(max-width:620px){.pair + .pair{border-left:none;padding-left:0;border-top:1px solid var(--line)}}
+  .pair .k{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;
+    font-weight:700;color:var(--mid)}
+  .pair.do .k{color:var(--good)}
+  .pair p{margin:5px 0 0;font-size:14px;line-height:1.5}
+  .pairing{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:start;
+    padding-top:8px}
+  .pairing .side .k{display:block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--mid);font-weight:700}
+  .pairing .side b{display:block;font-family:Georgia,serif;font-size:20px;font-weight:400;margin:3px 0 3px}
+  .pairing .side span{display:block;font-size:12.5px;color:var(--mid);line-height:1.5}
+  .pairing .vs{font-size:18px;color:var(--accent);padding-top:18px}
+  .astroHead{align-items:flex-start;margin:30px 0 12px;border-top:1px solid var(--ink);padding-top:14px}
+  .astroHead h2{font-size:26px;font-weight:400;letter-spacing:-.01em}
+  .astroHead .eyebrow2{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--mid);font-weight:700;margin-bottom:3px}
+  #view-astro .sectionTitle{margin:30px 0 12px;font-size:9.5px;letter-spacing:.16em;
+    border-bottom:1px solid var(--ink);padding-bottom:7px;color:var(--ink)}
+  .bigthree{grid-template-columns:repeat(3,1fr);gap:0;border-top:none;margin-bottom:4px}
+  @media(max-width:720px){.bigthree{grid-template-columns:1fr}}
+  .bgcard{border:none;border-bottom:1px solid var(--line);border-radius:0;background:none;
+    padding:12px 16px 16px 0}
+  .bgcard .role{font-size:9px;letter-spacing:.16em}
+  .bgcard .sign{font-size:23px;line-height:1.15;margin:6px 0 2px}
+  .bgcard .note{font-size:12px;max-width:27ch}
+  .chartGrid{gap:28px}
+  .wheelBox{border:none;border-radius:0;background:none;padding:0}
+  .ptable{border-radius:0}
+  .skycard{border-radius:0;border-top:1px solid var(--accent);background:var(--sky);padding:18px 20px;margin:28px 0}
+  .skycard .tochart{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+  .skycard .tochart .k{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .skycard .quiet{font-size:13px;color:var(--muted);line-height:1.5}
+  .strip{display:block;border-top:1px solid var(--line);margin:0 0 4px}
+  .day{display:grid;grid-template-columns:76px 1fr auto;align-items:baseline;gap:10px;
+    background:none;border:none;border-bottom:1px solid var(--line);border-radius:0;
+    padding:9px 2px;text-align:left}
+  .day .dow{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);font-weight:700}
+  .day .ms{font-family:Georgia,serif;font-size:17px}
+  .day .mg{font-size:15px;margin-right:9px;color:var(--accent);font-weight:400}
+  .day .ph{font-size:11px;color:var(--mid);letter-spacing:.04em}
+  .entry{border:none;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:12px 0}
+  .entries{gap:0}
+  .noteBox{background:none;border:none;border-top:1px solid var(--line);border-radius:0;padding:12px 0 0}
+  .setup{border:none;border-top:1px solid var(--line);border-radius:0;background:none;
+    padding:18px 0 0;max-width:none}
+
+  /* flat controls inside the sky tab, so they stop fighting the ruled layout */
+  #view-astro input,#view-astro select,#view-astro textarea{border-radius:0;background:transparent;
+    border:1px solid var(--line);padding:9px 10px;font-size:14px}
+  #view-astro input:focus,#view-astro select:focus,#view-astro textarea:focus{outline:1px solid var(--accent);
+    outline-offset:0;background:var(--field)}
+  #view-astro button.primary,#view-astro button.ghost{border-radius:0}
+  #view-astro .bookbar{gap:10px}
+  #view-astro .bookbar select{min-width:150px;border:none;border-bottom:1px solid var(--ink);
+    background:none;font-family:Georgia,"Times New Roman",serif;font-size:17px;padding:4px 4px 4px 0}
+  #view-astro .bookbar .ghost{border:1px solid var(--line);background:none;font-size:11px;
+    letter-spacing:.1em;text-transform:uppercase;padding:9px 12px;color:var(--mid)}
+  #view-astro .bookbar .ghost:hover{border-color:var(--ink);color:var(--ink);background:none}
+  #view-astro .journalForm button.primary{font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+    padding:11px 16px}
+  #view-astro .entries .entry:last-child{border-bottom:none}
+
+  /* ==================================================================
+     Concept C — layout, type and components only.
+     No colour is introduced here: every value is a :root variable.
+     ================================================================== */
+
+  /* ---- type ---- */
+  body{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  .brand h1,.askHead h2,.readingQ,.out h2,.tier .tname,.rd-q,
+  .dispatch h2,.astroHead h2,.bgcard .sign,.setup h2{
+    font-family:Georgia,"Times New Roman",serif}
+  .brand h1,.askHead h2,.readingQ,.tier .tname,.rd-q{font-weight:700}
+  label,.lbl{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);
+    font-weight:600;margin:0 0 8px}
+
+  /* ---- header: brand over tagline ---- */
+  header{display:block;text-align:center;background:none;border-bottom:none;
+    padding:26px 20px 6px}
+  header h1{display:block;margin:0;font-size:22px;font-style:italic;font-weight:700;
+    letter-spacing:0;line-height:1.2}
+  header h1::before{display:none}
+  header p{margin:6px 0 0;font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--accent);font-weight:600}
+  header,nav{padding-left:20px;padding-right:20px}
+
+  /* ---- tabs: text only, accent underline ---- */
+  nav{justify-content:center;gap:20px;padding:16px 20px 0;background:none;
+    border-bottom:1px solid var(--line)}
+  .tab{font-size:13px;padding:6px 0 10px;border:none;border-radius:0;background:none;
+    color:var(--mid);margin:0;border-bottom:2px solid transparent;font-weight:500}
+  .tab:hover{color:var(--ink)}
+  .tab.active{background:none;border:none;border-bottom:2px solid var(--accent);
+    color:var(--accent);font-weight:600}
+  .pill{background:none;border:1px solid var(--accent);color:var(--accent);font-size:9px;
+    font-weight:600;letter-spacing:.1em;padding:1px 6px;border-radius:999px;
+    vertical-align:2px;margin-left:5px}
+
+  /* ---- page measure ---- */
+  main{padding:26px 20px 64px;max-width:none;margin:0}
+  #view-ask{max-width:600px;margin:0 auto}
+  #view-reading{max-width:660px;margin:0 auto}
+  #view-readings{max-width:760px;margin:0 auto}
+  #view-astro{max-width:920px;margin:0 auto}
+
+  /* ---- home headline ---- */
+  .askHead{margin:28px 0 24px}
+  .askHead h2{margin:0;font-size:36px;line-height:1.08;letter-spacing:-.01em}
+  .askHead h2 span{display:block}
+  .askHead p{margin:12px 0 0;font-size:14px;color:var(--mid);line-height:1.5;max-width:46ch}
+
+  /* ---- category pills ---- */
+  .chips{gap:8px}
+  .chip{background:none;border:1px solid var(--line);color:var(--ink);padding:8px 16px;
+    border-radius:999px;font-size:13px;font-weight:500}
+  .chip:hover{border-color:var(--accent);color:var(--accent)}
+  .chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);
+    font-weight:700}
+
+  /* ---- question box ---- */
+  #question{background:var(--text);color:var(--bg);border:none;border-radius:18px;
+    min-height:104px;padding:16px 18px;font-size:16px;line-height:1.5}
+  #question::placeholder{color:var(--line);opacity:1}
+  #question:focus{background:var(--text);color:var(--bg);outline:2px solid var(--accent);
+    outline-offset:2px}
+  #view-ask input,#view-ask select{background:var(--field);border:1px solid var(--line);
+    border-radius:12px;padding:12px;font-size:14px}
+
+  /* ---- tier rows ---- */
+  .tiers{grid-template-columns:1fr;gap:10px}
+  .tier{display:flex;align-items:center;justify-content:space-between;gap:14px;
+    border-radius:16px;border:1px solid var(--line);background:none;padding:16px 18px;
+    box-shadow:none}
+  .tier .tleft{display:block;min-width:0}
+  .tier .tname{display:block;font-size:18px;font-weight:700;line-height:1.2;letter-spacing:0}
+  .tier .tmeta{display:block;font-size:13px;color:var(--mid);margin-top:4px;line-height:1.4}
+  .tier .tprice{display:block;font-size:20px;font-weight:700;color:var(--accent);margin:0;
+    letter-spacing:0;white-space:nowrap}
+  .tier:hover{border-color:var(--accent)}
+  .tier.on{background:var(--card);border-color:var(--accent);
+    box-shadow:inset 0 0 0 1px var(--accent)}
+
+  /* ---- sticky post button ---- */
+  .postBar{position:sticky;bottom:0;z-index:5;margin:10px -20px 0;padding:16px 20px 12px;
+    background-image:linear-gradient(180deg,transparent 0,var(--bg) 40%)}
+  .postBar .primary{display:block;width:100%;border:none;border-radius:999px;
+    padding:16px 20px;font-size:16px;font-weight:700;background:var(--accent);
+    color:var(--accent-ink)}
+  .postBar .primary:hover{background:var(--accent-hi)}
+  .postBar p{margin:9px 0 0;text-align:center;font-size:12px;color:var(--mid);letter-spacing:0}
+
+  /* ---- controls ---- */
+  button{border-radius:999px}
+  button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,
+  a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .tag{border-radius:999px}
+
+  /* ---- reading screen ---- */
+  .readingQ{font-size:28px;line-height:1.22;letter-spacing:-.01em;margin:4px 0 16px}
+  .receipt{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px 18px;background:none;
+    border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:16px}
+  .receipt div span{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--mid)}
+  .receipt div strong{display:block;font-size:13px;font-weight:600;margin-top:2px;
+    word-break:break-word}
+  .receipt .rcpt-r{margin-left:auto;text-align:right}
+  .receipt .rcpt-sub{flex:1 0 100%;margin:0;font-size:12px;color:var(--dim);line-height:1.5;
+    word-break:break-word}
+  .receipt .rcpt-sub b{color:var(--mid);font-weight:400}
+
+  .cardsGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 18px}
+  .cardsGrid[hidden]{display:none}
+  .rcard{border:1px solid var(--accent);border-radius:10px;padding:10px 7px;text-align:center;
+    min-width:0;background:none}
+  .rcard .rpos{display:block;font-size:9px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--accent);font-weight:600;line-height:1.35;word-break:break-word}
+  .rcard .rname{display:block;font-family:Georgia,"Times New Roman",serif;font-size:13px;
+    font-weight:700;line-height:1.25;margin:6px 0 3px;word-break:break-word}
+  .rcard .rori{display:block;font-size:10px;color:var(--mid);line-height:1.2}
+
+  .out{background:none;border:none;border-radius:0;padding:0;font-size:14.5px;line-height:1.62}
+  .out h2{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);
+    font-weight:600;margin:0;padding:18px 0 8px;border-top:1px solid var(--line);
+    border-bottom:none}
+  .out h2:first-child{padding-top:0;border-top:none}
+  .out p{margin:0 0 12px}
+  .out .choice{background:var(--card);border-left:3px solid var(--accent);
+    border-radius:0 12px 12px 0;padding:12px 14px;margin:0 0 14px}
+  .out .choice .ck{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--accent);font-weight:600;margin-bottom:5px}
+  .out .choice p{margin:0;font-size:15px;line-height:1.55}
+  .out .footer{margin-top:22px;font-size:13px;border-top:1px solid var(--line);padding-top:12px}
+  .out .closing{color:var(--accent);font-weight:600;font-size:14px}
+
+  .delivery{border-radius:14px;background:none}
+  .dhead{font-weight:600}
+  .dhead .dot{animation:none;background:var(--accent)}
+
+  /* ---- my readings ---- */
+  .rdList{display:flex;flex-direction:column;gap:12px}
+  .rd{border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:none}
+  .rd-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .rd-meta{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+    font-weight:600}
+  .rd-rating{font-size:12px;color:var(--mid);white-space:nowrap}
+  .rd-q{font-size:16px;font-weight:700;line-height:1.35;margin:8px 0 6px}
+  .rd-out{margin:0;font-size:12px;color:var(--mid);line-height:1.5}
+  .rd-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+  .rd-actions .ghost{font-size:12px;padding:6px 14px}
+
+  /* ==================================================================
+     My sky — Concept C. Layout, type and components only.
+     Every value below is an existing :root variable.
+     ================================================================== */
+
+  #view-astro{max-width:900px}
+
+  /* ---- free line ---- */
+  #view-astro .freebar{border:none;border-bottom:1px solid var(--line);border-radius:0;
+    background:none;padding:0 0 16px;margin:0 0 28px;max-width:62ch}
+  #view-astro .freebar b{display:block;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:6px}
+  #view-astro .freebar span{display:block;font-size:12px;line-height:1.6;color:var(--mid)}
+
+  /* ---- section labels ---- */
+  #view-astro .sectionTitle{margin:32px 0 14px;padding:16px 0 0;font-size:11px;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;
+    border-top:1px solid var(--line);border-bottom:none}
+
+  /* ---- dispatch ---- */
+  .dispatch .eyebrow{gap:8px 16px;font-size:11px;letter-spacing:.16em;color:var(--mid);
+    font-weight:600}
+  .dispatch .eyebrow span:last-child{color:var(--accent)}
+  #view-astro .dispatch h2{margin:14px 0 0;font-size:clamp(26px,4.4vw,34px);line-height:1.14;
+    font-weight:700;letter-spacing:-.015em;max-width:24ch}
+  .dispatch .facts{gap:8px;margin-top:18px;padding:0;border:none}
+  .dispatch .facts span{display:inline-flex;align-items:baseline;gap:5px;
+    border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:11px;
+    letter-spacing:.06em;text-transform:uppercase;color:var(--mid)}
+  .dispatch .facts b{font-size:13px;font-weight:400;color:var(--accent);margin:0}
+  .dispatch .read{margin:18px 0 0;font-size:15px;line-height:1.62;max-width:62ch}
+  .pairs{gap:10px;margin-top:20px;border:none}
+  .pair,.pair + .pair{border:1px solid var(--line);border-left:1px solid var(--line);
+    border-radius:12px;background:var(--card);padding:12px 14px}
+  .pair.do{border-left:3px solid var(--accent);border-radius:0 12px 12px 0}
+  .pair .k{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);
+    font-weight:600}
+  .pair.do .k{color:var(--accent)}
+  .pair p{margin:6px 0 0;font-size:14px;line-height:1.5}
+
+  /* ---- chart header ---- */
+  .astroHead{margin:34px 0 0;border-top:1px solid var(--line);padding-top:20px;
+    align-items:flex-start;gap:16px}
+  .astroHead .eyebrow2{font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--accent);font-weight:600;margin-bottom:6px}
+  #view-astro .astroHead h2{font-size:28px;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+  .astroHead .sub{font-size:12px;line-height:1.55;color:var(--mid);margin-top:6px}
+  .bookbar{gap:8px;margin:14px 0 0;align-items:center}
+  #view-astro .bookbar select{border:1px solid var(--line);border-radius:999px;
+    background:var(--field);font-family:inherit;font-size:13px;padding:9px 14px;min-width:0;
+    max-width:100%;color:var(--ink);font-weight:500}
+  #view-astro .bookbar select:focus{background:var(--field)}
+  #view-astro .bookbar .ghost{border:1px solid var(--line);border-radius:999px;font-size:12px;
+    letter-spacing:0;text-transform:none;padding:9px 14px;color:var(--mid)}
+  #view-astro .bookbar .ghost:hover{border-color:var(--accent);color:var(--accent);
+    background:none}
+  .approx{margin-top:12px;font-size:12px;line-height:1.5}
+
+  /* ---- sun · moon · rising ---- */
+  .bigthree{gap:10px;margin-bottom:0;border:none}
+  .bgcard{border:1px solid var(--line);border-radius:16px;background:none;
+    padding:16px 16px 18px}
+  .bgcard .role{font-size:11px;letter-spacing:.16em;color:var(--mid);font-weight:600}
+  .bgcard .sign{font-family:Georgia,"Times New Roman",serif;font-size:22px;font-weight:700;
+    line-height:1.2;margin:6px 0 2px;letter-spacing:0}
+  .bgcard .glyph{color:var(--accent);margin-right:7px;font-weight:400}
+  .bgcard .deg{font-size:12px;color:var(--mid)}
+  .bgcard .note{font-size:12px;color:var(--mid);line-height:1.5;margin-top:8px;max-width:none}
+
+  /* ---- your blueprint ---- */
+  .blueprint{display:flex;flex-direction:column;gap:10px}
+  .bpcard{border:1px solid var(--line);border-radius:16px;padding:18px 18px 20px}
+  .bprole{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);
+    font-weight:600;cursor:help}
+  .bpsign{font-family:Georgia,"Times New Roman",serif;font-size:22px;font-weight:700;
+    line-height:1.2;margin:6px 0 2px}
+  .bpmeta{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mid)}
+  .bpfields{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;margin-top:14px}
+  @media(max-width:720px){.bpfields{grid-template-columns:1fr}}
+  .bplabel{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);
+    font-weight:600}
+  .bptext{margin:5px 0 0;font-size:13.5px;line-height:1.6;max-width:56ch}
+  .bpmissing{font-size:13px;color:var(--mid);line-height:1.5;margin:10px 0 0}
+  .bpnote{font-size:12px;color:var(--mid);line-height:1.5;margin:12px 0 0}
+  .bpgroup{margin-top:26px}
+  .bpgrouptitle{font-family:Georgia,"Times New Roman",serif;font-size:18px;font-weight:700;
+    line-height:1.25;margin:0 0 10px}
+  .bphouse{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);
+    font-weight:600;line-height:1.5;margin-top:5px}
+  .bpaspect{font-family:Georgia,"Times New Roman",serif;font-size:17px;font-weight:700;
+    line-height:1.3;text-transform:capitalize}
+  .bphelper{font-size:12px;color:var(--mid);line-height:1.5;margin:12px 0 0}
+
+  /* ---- the chart ---- */
+  .chartGrid{gap:22px}
+  .wheelBox{border:1px solid var(--line);border-radius:16px;background:none;padding:10px}
+  .wheelBox svg{display:block;width:100%;height:auto}
+  #view-astro .ptable{background:none;border:1px solid var(--line);border-radius:14px;
+    overflow:hidden;font-size:13px}
+  #view-astro .ptable th{background:none;border-bottom:1px solid var(--line);font-size:10px;
+    letter-spacing:.14em;color:var(--mid);font-weight:600;padding:9px 10px}
+  #view-astro .ptable td{padding:9px 10px;border-bottom:1px solid var(--line)}
+  #view-astro .ptable tr:last-child td{border-bottom:none}
+  #view-astro .ptable td.g{color:var(--accent);font-size:15px}
+
+  /* ---- aspects ---- */
+  #view-astro .aspList{gap:0;font-size:12.5px}
+  #view-astro .asp{padding:8px 0}
+  #view-astro .asp .orb{font-size:12px;color:var(--mid)}
+
+  /* ---- the sky right now ---- */
+  .skycard{border:1px solid var(--line);border-top:1px solid var(--line);border-radius:16px;
+    background:var(--card);padding:18px 18px 20px;margin:26px 0 0}
+  .skycard h3{margin:0 0 14px;font-size:11px;letter-spacing:.16em;color:var(--accent);
+    font-weight:600}
+  .skygrid{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px 20px}
+  .skygrid .k{font-size:10px;letter-spacing:.12em;color:var(--mid);font-weight:600}
+  .skygrid .v{font-size:16px;line-height:1.3;margin-top:4px}
+  .skygrid .v small{font-size:11.5px;line-height:1.4;margin-top:3px}
+  .skycard .tochart{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+  .skycard .tochart .k{font-size:10px;letter-spacing:.16em;color:var(--mid)}
+  .skycard .quiet{font-size:13px;line-height:1.5}
+
+  /* ---- you two ---- */
+  .pairing{grid-template-columns:1fr auto 1fr;gap:14px;padding:0;align-items:start}
+  .pairing .side .k{font-size:10px;letter-spacing:.16em;color:var(--mid);font-weight:600}
+  .pairing .side b{font-family:Georgia,"Times New Roman",serif;font-size:20px;font-weight:700;
+    margin:5px 0 4px}
+  .pairing .side span{font-size:12.5px;line-height:1.55;color:var(--mid)}
+  .pairing .vs{font-size:16px;color:var(--accent);padding-top:22px}
+
+  /* ---- next seven days ---- */
+  .strip{border-top:1px solid var(--line);margin:0}
+  .day{grid-template-columns:70px 1fr auto;gap:10px;padding:11px 0;
+    border-bottom:1px solid var(--line)}
+  .day .dow{font-size:10px;letter-spacing:.14em;color:var(--mid);font-weight:600}
+  .day .ms{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:700}
+  .day .mg{font-size:15px}
+  .day .ph{font-size:11px;color:var(--mid)}
+
+  /* ---- journal ---- */
+  .journalForm{grid-template-columns:140px 1fr auto;gap:10px}
+  #view-astro .journalForm button.primary{border-radius:999px;font-size:12px;letter-spacing:0;
+    text-transform:none;padding:12px 20px;font-weight:700;white-space:nowrap}
+  .noteBox{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:12px 14px;font-size:12.5px;line-height:1.55;color:var(--mid);margin-top:12px}
+  .entries{gap:10px;margin-top:12px}
+  .entry{border:1px solid var(--line);border-radius:16px;background:none;padding:14px 16px;
+    font-size:14px;line-height:1.55}
+  #view-astro .entries .entry:last-child{border-bottom:1px solid var(--line)}
+  .entry .meta{font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:6px;line-height:1.5;padding-right:70px}
+  .entry .mood{font-weight:600;text-transform:capitalize;color:var(--ink)}
+  .entry .del{float:right;border:1px solid var(--line);border-radius:999px;
+    background:none;color:var(--mid);font-size:11px;padding:2px 9px;text-decoration:none}
+  .entry .del:hover{color:var(--ink);border-color:var(--accent)}
+
+  /* ---- cast your chart ---- */
+  .setup{border:1px solid var(--line);border-radius:16px;background:none;
+    padding:30px 30px 26px;margin-top:18px;max-width:660px}
+  #view-astro .setup h2{font-family:Georgia,"Times New Roman",serif;font-size:26px;
+    font-weight:700;margin:0 0 10px;line-height:1.2}
+  .setup p{font-size:13.5px;line-height:1.65;color:var(--mid);margin:0 0 28px;max-width:46ch}
+
+  /* roomier rhythm inside the form: a clear gap under each label, a wider
+     gutter between columns, and controls tall enough to sit easily on a phone */
+  #view-astro .setup .field{margin-bottom:22px}
+  #view-astro .setup .row3{gap:20px 18px}
+  #view-astro .setup label,#view-astro .setup .lbl{margin-bottom:9px;line-height:1.4}
+  #view-astro .setup input,#view-astro .setup select{padding:13px 14px;font-size:15px;
+    border-radius:10px}
+  #view-astro .setup .check{margin:0;padding:2px 0 2px}
+  #view-astro .setup .hint{max-width:48ch;margin-top:16px;line-height:1.65}
+  #view-astro .setup button.primary,#view-astro .setup button.ghost{margin-top:8px}
+  #view-astro .setup button.ghost{margin-left:8px}
+  @media(max-width:620px){
+    .setup{padding:24px 20px 22px;margin-top:14px}
+    #view-astro .setup h2{font-size:23px}
+    .setup p{margin-bottom:24px}
+    #view-astro .setup .field{margin-bottom:20px}
+    #view-astro .setup .row3{gap:16px}
+    #view-astro .setup button.ghost{margin-left:0}
+  }
+
+  /* ---- controls inside the sky tab ---- */
+  #view-astro input,#view-astro select,#view-astro textarea{border:1px solid var(--line);
+    border-radius:12px;background:var(--field);padding:10px 12px;font-size:14px;
+    color:var(--ink)}
+  #view-astro input:focus,#view-astro select:focus,#view-astro textarea:focus,
+  #view-astro input:focus-visible,#view-astro select:focus-visible,
+  #view-astro textarea:focus-visible,#view-astro button:focus-visible{
+    outline:2px solid var(--accent);outline-offset:2px}
+  #view-astro button.primary,#view-astro button.ghost{border-radius:999px}
+  #view-astro button.primary{background:var(--accent);border:1px solid var(--accent);
+    color:var(--accent-ink);font-weight:700;font-size:14px;padding:12px 20px}
+  #view-astro button.primary:hover{background:var(--accent-hi)}
+  #view-astro button.ghost{border:1px solid var(--line);color:var(--mid);font-size:13px;
+    padding:10px 16px}
+  #view-astro button.ghost:hover{border-color:var(--accent);color:var(--accent);
+    background:none}
+  #view-astro .errors{border-radius:12px}
+  #view-astro .check{margin:0;font-size:13px}
+  #view-astro .check input{width:16px;height:16px;padding:0;border:none;border-radius:4px;
+    background:none;accent-color:var(--accent);margin-top:3px}
+  #view-astro .hint{font-size:12px;line-height:1.5;color:var(--mid);margin-top:8px}
+
+  @media(max-width:620px){
+    .dispatch .facts span{font-size:10.5px;padding:4px 10px}
+    .pairing{grid-template-columns:1fr;gap:12px}
+    .pairing .vs{display:none}
+    .pairing .side + .side{border-top:1px solid var(--line);padding-top:12px}
+    .day{grid-template-columns:58px 1fr;gap:4px 10px}
+    .day .ph{grid-column:2}
+    #view-astro .journalForm{grid-template-columns:1fr}
+    #view-astro .journalForm button.primary{width:100%}
+    #view-astro .bookbar{width:100%}
+    #view-astro .bookbar select{flex:1 1 auto}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>CM Align</h1>
+    <p>POWER · PURPOSE · PRECISION</p>
+  </div>
+</header>
+
+<nav>
+  <button class="tab active" data-view="ask" type="button">Ask a question</button>
+  <button class="tab" data-view="readings" type="button">My readings <span class="count" id="orderCount"></span></button>
+  <button class="tab" data-view="astro" type="button">My sky <span class="pill">Free</span></button>
+</nav>
+
+<main>
+  <!-- ---------- ASK ---------- -->  <section class="panel active" id="view-ask">
+    <div class="askHead">
+      <h2><span>Say it plainly.</span><span>See it clearly.</span></h2>
+      <p>Behavior-first tarot. Your question, your cards, your next move.</p>
+    </div>
+
+    <form id="orderForm" novalidate autocomplete="on">
+      <div class="banner" id="payBanner" role="status" aria-live="polite" hidden></div>
+      <div class="errors" id="errors" role="alert" aria-live="polite"></div>
+
+      <div class="field">
+        <span class="lbl">What is it about?</span>
+        <div class="chips" id="catChips">
+          <button class="chip on" type="button" data-cat="love">Love</button>
+          <button class="chip" type="button" data-cat="work">Work</button>
+          <button class="chip" type="button" data-cat="money">Money</button>
+          <button class="chip" type="button" data-cat="general">General</button>
+        </div>
+        <select id="category" name="category" class="sr" tabindex="-1" aria-hidden="true">
+          <option value="love" selected>Love</option>
+          <option value="work">Work</option>
+          <option value="money">Money</option>
+          <option value="general">General</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="question">Your question</label>
+        <textarea id="question" name="question" placeholder="e.g. Should I take the offer, or stay where I am until spring?"></textarea>
+        <div class="hint">One question at a time. Specific beats broad — and a question about someone else's private thoughts gets read around, not guessed at.</div>
+      </div>
+
+      <div class="field">
+        <span class="lbl">How long a reading?</span>
+        <div class="tiers" id="tierCards">
+          <button class="tier" type="button" data-tier-card="quick">
+            <span class="tleft">
+              <span class="tname">Quick</span>
+              <span class="tmeta">3 cards · one straight answer</span>
+            </span>
+            <span class="tprice">$15</span>
+          </button>
+          <button class="tier on" type="button" data-tier-card="situation">
+            <span class="tleft">
+              <span class="tname">Situation</span>
+              <span class="tmeta">6 cards · the pattern and the move</span>
+            </span>
+            <span class="tprice">$25</span>
+          </button>
+          <button class="tier" type="button" data-tier-card="deep">
+            <span class="tleft">
+              <span class="tname">Deep</span>
+              <span class="tmeta">9 cards · the full picture</span>
+            </span>
+            <span class="tprice">$45</span>
+          </button>
+        </div>
+        <select id="tier" name="tier" class="sr" tabindex="-1" aria-hidden="true">
+          <option value="quick">Quick — 3 cards</option>
+          <option value="situation" selected>Situation — 6 cards</option>
+          <option value="deep">Deep — 9 cards</option>
+        </select>
+        <div class="price" id="priceLine"></div>
+        <div class="payline" id="payNote"></div>
+      </div>
+
+      <div class="grid">
+        <div class="field">
+          <label for="clientName">Your name</label>
+          <input id="clientName" name="name" autocomplete="name" placeholder="First and last name">
+        </div>
+        <div class="field">
+          <label for="clientEmail">Your email</label>
+          <input id="clientEmail" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+        </div>
+      </div>
+
+      <label class="check" for="followup">
+        <input type="checkbox" id="followup">
+        <span>This is a follow-up to an earlier reading — take $7 off.</span>
+      </label>
+
+      <div class="hint">Readings are paid. Your chart book and journal on the My sky tab are free and stay free.</div>
+
+      <div class="postBar">
+        <button class="primary submit" id="postBtn" type="submit">Post question</button>
+        <p>For guidance and entertainment. No refunds after delivery.</p>
+      </div>
+    </form>
+  </section>
+
+  <!-- ---------- READING ---------- -->
+  <section class="panel" id="view-reading">
+    <h2 class="readingQ" id="readingQuestion"></h2>
+    <div class="receipt" id="receipt"></div>
+    <div class="cardsGrid" id="readingCards" hidden></div>
+    <div class="toolbar" id="readingTags"></div>
+
+    <div class="delivery" id="delivery">
+      <div class="dhead"><span class="dot"></span> Reading in progress</div>
+      <div class="dsteps">
+        <span data-step="1">Shuffling the deck</span>
+        <span data-step="2">Drawing your cards</span>
+        <span data-step="3">Writing it up</span>
+      </div>
+    </div>
+
+    <div class="out" id="readingBody"></div>
+
+    <div class="rate" id="rateBlock">
+      <span class="rateLabel">Did this land?</span>
+      <span class="stars" id="stars">
+        <button class="star" type="button" data-rate="1" aria-label="1 out of 5">★</button>
+        <button class="star" type="button" data-rate="2" aria-label="2 out of 5">★</button>
+        <button class="star" type="button" data-rate="3" aria-label="3 out of 5">★</button>
+        <button class="star" type="button" data-rate="4" aria-label="4 out of 5">★</button>
+        <button class="star" type="button" data-rate="5" aria-label="5 out of 5">★</button>
+      </span>
+      <span id="rateNote"></span>
+    </div>
+
+    <div class="toolbar">
+      <button class="ghost" id="copyReading" type="button">Copy reading</button>
+      <button class="ghost" id="rewriteBtn" type="button">Rewrite</button>
+      <span class="tag" id="polishState"></span>
+      <button class="ghost" id="followUpBtn" type="button">Ask a follow-up</button>
+      <button class="ghost" id="backToNew" type="button">New question</button>
+      <button class="ghost" id="backToOrders" type="button">All readings</button>
+    </div>
+  </section>
+
+  <!-- ---------- READINGS ---------- -->
+  <section class="panel" id="view-readings">
+    <div class="toolbar">
+      <input id="orderSearch" type="search" placeholder="Search order ID, name, question or card…" autocomplete="off">
+      <button class="ghost" id="exportLog" type="button">Export log (CSV)</button>
+      <span class="tag" id="orderSummary"></span>
+    </div>
+    <div id="ordersWrap"></div>
+    <p class="logNote">Every reading is kept here with its cards and full text. It lives in this browser, so export a CSV now and then to keep a copy. Ratings and follow-up flags go into the export too.</p>
+  </section>
+
+  <!-- ---------- ASTROLOGY ---------- -->
+  <section class="panel" id="view-astro">
+    <div class="freebar">
+      <b>Free, always</b>
+      <span>A plain-spoken dispatch each day, your birth chart, and a journal that keeps the sky next to how the day felt. Readings stay the paid part.</span>
+    </div>
+    <div id="astroWrap"></div>
+  </section>
+</main>
+
+<script src="cards.js"></script>
+<script src="engine.js"></script>
+<script src="astro.js"></script>
+<script src="astro-ui.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

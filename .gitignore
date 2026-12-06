@@ -1,0 +1,24 @@
+# keys and payment records never belong in version control
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.dev.vars
+data/
+*.log
+node_modules/
+.DS_Store
+
+# editor and tool state
+files/.freebuff-project-files.json
+
+# hosted build output and local deployment state (rebuilt by deploy/build.js)
+deploy/out/
+deploy/.dev.vars
+deploy/.wrangler/
+deploy/wrangler.log
+.wrangler/
+
+# uploaded source archive of this project, not part of the repo
+files/cm-align-housekeeping.zip

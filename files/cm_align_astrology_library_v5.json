@@ -1,0 +1,1136 @@
+{
+  "library": "CM Align Astrology Library",
+  "section": "v5 Jupiter and Saturn in signs and houses",
+  "version": "5.0.0",
+  "status": "approved",
+  "entries": [
+    {
+      "id": "natal.jupiter.aries",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars",
+      "recognizable_behavior": "You expand through boldness and starting. Growth comes from taking the first step.",
+      "pressure_response": "Overconfidence. You commit before you check.",
+      "choice_point": "What are you launching because it is right, not because it is exciting?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.taurus",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "ruler": "Venus",
+      "recognizable_behavior": "You grow through steady accumulation: skills, money, comfort.",
+      "pressure_response": "Indulgence and complacency. More becomes the goal.",
+      "choice_point": "Is this enough, or is more doing the work of purpose?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.gemini",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You grow by learning, talking, and collecting perspectives.",
+      "pressure_response": "Knowing a little about everything. Opinions outrun depth.",
+      "choice_point": "Which subject deserves depth?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.cancer",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon",
+      "recognizable_behavior": "You grow through family, belonging, and care.",
+      "pressure_response": "Over-nurturing. Protection that keeps people small.",
+      "choice_point": "Is your care helping them grow, or keeping them close?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.leo",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "recognizable_behavior": "You grow by creating, leading, and being generous.",
+      "pressure_response": "Showiness, and giving in order to be seen.",
+      "choice_point": "Are you giving for them, or for the audience?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.virgo",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You grow through craft, service, and improving how things work.",
+      "pressure_response": "Perfectionism disguised as diligence. Details block the larger purpose.",
+      "choice_point": "What does this work need to be good enough for?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.libra",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "recognizable_behavior": "You grow through partnership, fairness, and cooperation.",
+      "pressure_response": "Relying on others to carry your direction.",
+      "choice_point": "What would you pursue if nobody needed to agree?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.scorpio",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto",
+      "recognizable_behavior": "You grow through depth, crisis, and what you are willing to look at.",
+      "pressure_response": "Obsession. Intensity gets mistaken for meaning.",
+      "choice_point": "Is this depth, or fixation?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.sagittarius",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "recognizable_behavior": "You grow through beliefs, travel, and big questions.",
+      "pressure_response": "Preaching. Certainty outruns evidence.",
+      "choice_point": "What would change your mind?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.capricorn",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "recognizable_behavior": "You grow through discipline and earning each step.",
+      "pressure_response": "Valuing only what can be measured. Success becomes joyless.",
+      "choice_point": "What does success need to feel like?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.aquarius",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus",
+      "recognizable_behavior": "You grow through ideas, causes, and community.",
+      "pressure_response": "Loving humanity more easily than individuals.",
+      "choice_point": "Who specifically are you showing up for?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.pisces",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_sign",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Jupiter / Neptune",
+      "recognizable_behavior": "You grow through faith, imagination, and compassion.",
+      "pressure_response": "Vague hope replaces a plan, and you give past your limit.",
+      "choice_point": "What is the plan under the hope?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.aries",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars",
+      "recognizable_behavior": "You learn to act on your own authority.",
+      "pressure_response": "Fear of acting wrong freezes you, or you act aggressively to avoid doubt.",
+      "choice_point": "What would you do if mistakes were survivable?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.taurus",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "ruler": "Venus",
+      "recognizable_behavior": "You learn security by building it slowly.",
+      "pressure_response": "Scarcity thinking. You hold tight to what you have.",
+      "choice_point": "What are you hoarding?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.gemini",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You learn to think and speak with discipline.",
+      "pressure_response": "Fear of sounding stupid. You overprepare or stay silent.",
+      "choice_point": "Say it imperfectly, or not at all?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.cancer",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon",
+      "recognizable_behavior": "You learn to build emotional safety yourself.",
+      "pressure_response": "Guardedness. You take responsibility for everyone's feelings.",
+      "choice_point": "Which responsibility is actually yours?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.leo",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "recognizable_behavior": "You learn to earn confidence instead of performing it.",
+      "pressure_response": "Fear of not being good enough to be seen.",
+      "choice_point": "Show it unfinished, or wait until it is flawless?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.virgo",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You learn to work with structure and standards.",
+      "pressure_response": "Harsh self-criticism. The work is never done.",
+      "choice_point": "Is this standard serving the work, or your fear?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.libra",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "recognizable_behavior": "You learn commitment and fairness in relationships.",
+      "pressure_response": "Fear of rejection makes you rigid or avoidant.",
+      "choice_point": "What commitment are you avoiding, or clinging to?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.scorpio",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto",
+      "recognizable_behavior": "You learn to face fear and loss directly.",
+      "pressure_response": "Control. Trust feels like danger.",
+      "choice_point": "What would trust cost, and what does not trusting cost?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.sagittarius",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "recognizable_behavior": "You learn to ground your beliefs in experience.",
+      "pressure_response": "Doubt about your own convictions, or rigid dogma.",
+      "choice_point": "What do you believe because you tested it?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.capricorn",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "recognizable_behavior": "You learn authority and responsibility the hard way.",
+      "pressure_response": "Carrying too much and trusting no one to help.",
+      "choice_point": "What can you put down?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.aquarius",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus",
+      "recognizable_behavior": "You learn to hold independence with responsibility.",
+      "pressure_response": "Isolation, and rules for their own sake.",
+      "choice_point": "Whom do you owe, and whom do you resist?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.pisces",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_sign",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Jupiter / Neptune",
+      "recognizable_behavior": "You learn limits around giving and escaping.",
+      "pressure_response": "Overwhelm. Fear of losing yourself in other people.",
+      "choice_point": "Where do you stop and where do others begin?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "Many people born in the same period share this sign.",
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house1",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "recognizable_behavior": "You come across as optimistic and generous.",
+      "choice_point": "Promise less, or deliver more?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house2",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "recognizable_behavior": "Money and resources tend to expand, and so do expenses.",
+      "choice_point": "Is this growth, or spending?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house3",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 3,
+      "house_domain": "Communication and daily learning",
+      "recognizable_behavior": "You grow through learning, writing, and connection.",
+      "choice_point": "What are you teaching others, and have you learned it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house4",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "recognizable_behavior": "Home and family are sources of support and expansion.",
+      "choice_point": "Is home a base, or a place to hide?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house5",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "recognizable_behavior": "Creativity, romance, and risk-taking bring growth.",
+      "choice_point": "Which risk is worth it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house6",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "recognizable_behavior": "Work and health habits improve with steady effort and generosity.",
+      "choice_point": "Is your workload growth, or avoidance of rest?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house7",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 7,
+      "house_domain": "Partnerships",
+      "recognizable_behavior": "Partnerships bring opportunity and belief.",
+      "choice_point": "Are you trusting the person, or the potential?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house8",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, and loss",
+      "recognizable_behavior": "Shared resources and deep bonds can expand, and so can debt.",
+      "choice_point": "What are you borrowing against?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house9",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 9,
+      "house_domain": "Belief, travel, and higher learning",
+      "recognizable_behavior": "Belief, travel, and study are your natural growth areas.",
+      "choice_point": "What belief needs testing?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house10",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 10,
+      "house_domain": "Career and public role",
+      "recognizable_behavior": "Career benefits from vision and opportunity.",
+      "choice_point": "Does the role fit, or only look big?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house11",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 11,
+      "house_domain": "Community and long-term hopes",
+      "recognizable_behavior": "Friends and community expand your options.",
+      "choice_point": "Who opens doors, and who only fills time?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.jupiter.house12",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "jupiter_in_house",
+      "body": "Jupiter",
+      "body_role": "Growth and trust: where you expand and where you overreach.",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, and the unseen",
+      "recognizable_behavior": "Quiet faith and private growth that others do not see.",
+      "choice_point": "What are you trusting without evidence?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house1",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "recognizable_behavior": "You appear serious and carry self-doubt about how you present.",
+      "choice_point": "What would you show if you were not guarded?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house2",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "recognizable_behavior": "Money feels earned, scarce, and slow.",
+      "choice_point": "What does enough look like?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house3",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 3,
+      "house_domain": "Communication and daily learning",
+      "recognizable_behavior": "You communicate carefully and may doubt your voice.",
+      "choice_point": "What are you not saying out of fear?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house4",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "recognizable_behavior": "Family carried duty, or home felt restricted.",
+      "choice_point": "What are you rebuilding, and what are you repeating?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house5",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "recognizable_behavior": "Joy feels like it must be earned. Romance and play take courage.",
+      "choice_point": "What would you do for pleasure with no goal?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house6",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "recognizable_behavior": "Work is heavy with responsibility, and health needs routine.",
+      "choice_point": "What pace can you sustain?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house7",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 7,
+      "house_domain": "Partnerships",
+      "recognizable_behavior": "Commitment is serious. You take partnership slowly, or heavily.",
+      "choice_point": "What are you afraid to ask for?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house8",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, and loss",
+      "recognizable_behavior": "Fear around trust, loss, and shared resources.",
+      "choice_point": "What do you need to say about money or trust?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house9",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 9,
+      "house_domain": "Belief, travel, and higher learning",
+      "recognizable_behavior": "Your beliefs get tested. You doubt them, or hold them rigidly.",
+      "choice_point": "What do you believe because you tested it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house10",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 10,
+      "house_domain": "Career and public role",
+      "recognizable_behavior": "Career is a long build and carries pressure.",
+      "choice_point": "Is the weight you carry actually yours?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house11",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 11,
+      "house_domain": "Community and long-term hopes",
+      "recognizable_behavior": "You have few close friends, and belonging is earned.",
+      "choice_point": "Who do you not have to prove yourself to?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.saturn.house12",
+      "version": "5.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "saturn_in_house",
+      "body": "Saturn",
+      "body_role": "Structure and limits: where you build slowly and where fear sits.",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, and the unseen",
+      "recognizable_behavior": "Fears and burdens are kept private.",
+      "choice_point": "What are you carrying alone?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    }
+  ]
+}

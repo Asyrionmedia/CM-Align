@@ -1,0 +1,1348 @@
+{
+  "library": "CM Align Astrology Library",
+  "section": "v8 Angles, natal retrogrades, chart patterns",
+  "version": "8.0.0",
+  "status": "approved",
+  "meta": {
+    "chart_ruler_map_traditional": {
+      "aries": "Mars",
+      "taurus": "Venus",
+      "gemini": "Mercury",
+      "cancer": "Moon",
+      "leo": "Sun",
+      "virgo": "Mercury",
+      "libra": "Venus",
+      "scorpio": "Mars",
+      "sagittarius": "Jupiter",
+      "capricorn": "Saturn",
+      "aquarius": "Saturn",
+      "pisces": "Jupiter"
+    },
+    "note": "Uses traditional rulers. Decision needed: traditional or modern (Scorpio: Pluto, Aquarius: Uranus, Pisces: Neptune). Descendant is the sign opposite Rising. IC is the sign opposite the Midheaven; no separate entries."
+  },
+  "entries": [
+    {
+      "id": "natal.midheaven.aries",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "recognizable_behavior": "You are meant to be seen as a starter and decision-maker. Public work rewards initiative.",
+      "pressure_response": "Impatience with process. You leave before the work matures.",
+      "choice_point": "Lead the project, or finish it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.midheaven.taurus",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "recognizable_behavior": "Your public role rests on reliability and tangible results.",
+      "pressure_response": "Resistance to changing a path that already works.",
+      "choice_point": "Is this path still yours?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.midheaven.gemini",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "recognizable_behavior": "Your work involves communication, ideas, and versatility.",
+      "pressure_response": "Scattered direction. You become known for many things and master few.",
+      "choice_point": "Which thing do you want to be known for?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.midheaven.cancer",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "recognizable_behavior": "Public work involves care, protection, or building a base for others.",
+      "pressure_response": "Work becomes personal and criticism lands hard.",
+      "choice_point": "Where does caring end and carrying begin?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.midheaven.leo",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "recognizable_behavior": "You want work where you are visible and can lead or create.",
+      "pressure_response": "Needing recognition and sulking without it.",
+      "choice_point": "What is the work, apart from the applause?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.midheaven.virgo",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "recognizable_behavior": "Reputation comes from skill, precision, and usefulness.",
+      "pressure_response": "Perfectionism limits what you release.",
+      "choice_point": "What is good enough to publish?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.midheaven.libra",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "recognizable_behavior": "Your public role involves partnership, diplomacy, or design.",
+      "pressure_response": "Reputation depends on approval, so you avoid unpopular decisions.",
+      "choice_point": "Whose approval does this career need?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.midheaven.scorpio",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "recognizable_behavior": "Career is intense: research, strategy, or transformation, often behind the scenes.",
+      "pressure_response": "Control and secrecy. Others do not know your intentions.",
+      "choice_point": "What would you do with the power you aim for?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.midheaven.sagittarius",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "recognizable_behavior": "Career involves teaching, travel, publishing, or big-picture work.",
+      "pressure_response": "Overcommitting, and leaving before a path matures.",
+      "choice_point": "What do you want to be known for believing?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.midheaven.capricorn",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "recognizable_behavior": "Career is a long climb, with authority earned over time.",
+      "pressure_response": "Work becomes identity and rest feels like failure.",
+      "choice_point": "What is this climb for?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.midheaven.aquarius",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "recognizable_behavior": "Career is unconventional or involves innovation, technology, or groups.",
+      "pressure_response": "Detachment from the people the work serves.",
+      "choice_point": "Who is this work for?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.midheaven.pisces",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "midheaven_in_sign",
+      "body": "Midheaven",
+      "body_role": "Public role: what you build and are known for. Requires reliable birth time.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "recognizable_behavior": "Career involves creativity, healing, or service on a path that may not be straight.",
+      "pressure_response": "Unclear direction, and boundaries around work blur.",
+      "choice_point": "What is the work you can describe in one sentence?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a career prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.aries",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "recognizable_behavior": "You are drawn to direct, decisive partners.",
+      "choice_point": "Do you want strength, or to avoid deciding?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.taurus",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "recognizable_behavior": "You are drawn to steady, sensual partners.",
+      "choice_point": "Is this stable, or only familiar?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.gemini",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "recognizable_behavior": "You are drawn to curious, talkative partners.",
+      "choice_point": "Can this person stay when it gets serious?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.cancer",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "recognizable_behavior": "You are drawn to caring, protective partners.",
+      "choice_point": "Is this care, or dependence?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.leo",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "recognizable_behavior": "You are drawn to confident, warm partners.",
+      "choice_point": "Do you want their warmth, or their spotlight?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.virgo",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "recognizable_behavior": "You are drawn to capable, practical partners.",
+      "choice_point": "Are you being helped, or managed?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.libra",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "recognizable_behavior": "You are drawn to charming, fair-minded partners.",
+      "choice_point": "Do they say what they want?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.scorpio",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "recognizable_behavior": "You are drawn to intense, private partners.",
+      "choice_point": "What have they actually told you?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.sagittarius",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "recognizable_behavior": "You are drawn to free-spirited, honest partners.",
+      "choice_point": "Can they commit, or only be exciting?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.capricorn",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "recognizable_behavior": "You are drawn to serious, established partners.",
+      "choice_point": "Do you want stability, or authority?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.aquarius",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "recognizable_behavior": "You are drawn to independent, unconventional partners.",
+      "choice_point": "Can you close the distance?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.descendant.pisces",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "descendant_in_sign",
+      "body": "Descendant",
+      "body_role": "What you seek and project in partners. Sits opposite the Rising sign. Requires reliable birth time.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "recognizable_behavior": "You are drawn to gentle, imaginative partners.",
+      "choice_point": "Are you seeing them, or your picture of them?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Describes a pattern of attraction, not a person."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.retrograde.mercury",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "natal_retrograde",
+      "body": "Mercury",
+      "body_role": "Planet retrograde at birth.",
+      "recognizable_behavior": "You process internally before speaking, and your thinking runs on its own timing.",
+      "pressure_response": "Second-guessing. The words arrive after the moment has passed.",
+      "choice_point": "Say it late, or not at all?",
+      "requires_birth_time": false,
+      "generational_weight": "normal",
+      "interpretation_limits": [
+        "Retrograde is apparent motion seen from Earth. It is a nuance on the placement, not a separate personality."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.retrograde.venus",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "natal_retrograde",
+      "body": "Venus",
+      "body_role": "Planet retrograde at birth.",
+      "recognizable_behavior": "You take time to know what you want in love and money, and your values are private.",
+      "pressure_response": "Waiting so long that others decide for you.",
+      "choice_point": "Wait until you are sure, or say it now?",
+      "requires_birth_time": false,
+      "generational_weight": "normal",
+      "interpretation_limits": [
+        "Retrograde is apparent motion seen from Earth. It is a nuance on the placement, not a separate personality."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.retrograde.mars",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "natal_retrograde",
+      "body": "Mars",
+      "body_role": "Planet retrograde at birth.",
+      "recognizable_behavior": "Anger and drive go inward. You do not act on first impulse.",
+      "pressure_response": "Anger stored and expressed later, or sideways.",
+      "choice_point": "Say it now, or carry it?",
+      "requires_birth_time": false,
+      "generational_weight": "normal",
+      "interpretation_limits": [
+        "Retrograde is apparent motion seen from Earth. It is a nuance on the placement, not a separate personality."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.retrograde.jupiter",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "natal_retrograde",
+      "body": "Jupiter",
+      "body_role": "Planet retrograde at birth.",
+      "recognizable_behavior": "Growth and belief are private and internal.",
+      "pressure_response": "Doubt about your own convictions.",
+      "choice_point": "What do you believe that you have not said?",
+      "requires_birth_time": false,
+      "generational_weight": "normal",
+      "interpretation_limits": [
+        "Retrograde is apparent motion seen from Earth. It is a nuance on the placement, not a separate personality."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.retrograde.saturn",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "natal_retrograde",
+      "body": "Saturn",
+      "body_role": "Planet retrograde at birth.",
+      "recognizable_behavior": "You hold your own authority and doubt external rules.",
+      "pressure_response": "Self-imposed limits that nobody asked for.",
+      "choice_point": "Whose rules are these?",
+      "requires_birth_time": false,
+      "generational_weight": "normal",
+      "interpretation_limits": [
+        "Retrograde is apparent motion seen from Earth. It is a nuance on the placement, not a separate personality."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.retrograde.uranus",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "natal_retrograde",
+      "body": "Uranus",
+      "body_role": "Planet retrograde at birth.",
+      "recognizable_behavior": "Independence is internal and change happens privately.",
+      "pressure_response": "Keeping change hidden until it is forced.",
+      "choice_point": "What changed that you have not told anyone?",
+      "requires_birth_time": false,
+      "generational_weight": "low",
+      "interpretation_limits": [
+        "Retrograde is apparent motion seen from Earth. It is a nuance on the placement, not a separate personality."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.retrograde.neptune",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "natal_retrograde",
+      "body": "Neptune",
+      "body_role": "Planet retrograde at birth.",
+      "recognizable_behavior": "Intuition and imagination turn inward.",
+      "pressure_response": "Doubting what you perceive.",
+      "choice_point": "What do you see that others do not?",
+      "requires_birth_time": false,
+      "generational_weight": "low",
+      "interpretation_limits": [
+        "Retrograde is apparent motion seen from Earth. It is a nuance on the placement, not a separate personality."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.retrograde.pluto",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "natal_retrograde",
+      "body": "Pluto",
+      "body_role": "Planet retrograde at birth.",
+      "recognizable_behavior": "Transformation is private and slow.",
+      "pressure_response": "Change that stays out of sight.",
+      "choice_point": "What are you changing quietly?",
+      "requires_birth_time": false,
+      "generational_weight": "low",
+      "interpretation_limits": [
+        "Retrograde is apparent motion seen from Earth. It is a nuance on the placement, not a separate personality."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.element_heavy.fire",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_element_heavy",
+      "title": "Fire emphasis",
+      "trigger": "Engine rule, default: 5 or more of Sun through Pluto plus Rising in this element",
+      "recognizable_behavior": "You act on enthusiasm and conviction.",
+      "pressure_response": "Burnout, impatience, and running over other people's pace.",
+      "choice_point": "What does this need besides energy?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.element_heavy.earth",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_element_heavy",
+      "title": "Earth emphasis",
+      "trigger": "Engine rule, default: 5 or more of Sun through Pluto plus Rising in this element",
+      "recognizable_behavior": "You trust what is practical and proven.",
+      "pressure_response": "Rigidity, and dismissing what cannot be measured.",
+      "choice_point": "What would you try without proof?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.element_heavy.air",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_element_heavy",
+      "title": "Air emphasis",
+      "trigger": "Engine rule, default: 5 or more of Sun through Pluto plus Rising in this element",
+      "recognizable_behavior": "You process through thought and conversation.",
+      "pressure_response": "Staying in your head. Feelings get intellectualized.",
+      "choice_point": "What do you feel, apart from what you think?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.element_heavy.water",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_element_heavy",
+      "title": "Water emphasis",
+      "trigger": "Engine rule, default: 5 or more of Sun through Pluto plus Rising in this element",
+      "recognizable_behavior": "You process through feeling and intuition.",
+      "pressure_response": "Overwhelm and absorbing moods.",
+      "choice_point": "Whose feeling is this?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.element_light.fire",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_element_light",
+      "title": "Light on Fire",
+      "trigger": "Engine rule, default: 1 or fewer of Sun through Pluto plus Rising in this element",
+      "recognizable_behavior": "Initiative does not come naturally. You may wait for energy before starting.",
+      "choice_point": "What would starting look like without enthusiasm?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.element_light.earth",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_element_light",
+      "title": "Light on Earth",
+      "trigger": "Engine rule, default: 1 or fewer of Sun through Pluto plus Rising in this element",
+      "recognizable_behavior": "Practical routines take deliberate effort.",
+      "choice_point": "What system keeps you steady?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.element_light.air",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_element_light",
+      "title": "Light on Air",
+      "trigger": "Engine rule, default: 1 or fewer of Sun through Pluto plus Rising in this element",
+      "recognizable_behavior": "Detached analysis is harder. You may be absorbed in the moment.",
+      "choice_point": "Who can give you perspective?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.element_light.water",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_element_light",
+      "title": "Light on Water",
+      "trigger": "Engine rule, default: 1 or fewer of Sun through Pluto plus Rising in this element",
+      "recognizable_behavior": "Emotion may feel distant or uncomfortable.",
+      "choice_point": "What would you feel if you stopped explaining?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.modality_heavy.cardinal",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_modality_heavy",
+      "title": "Cardinal emphasis",
+      "trigger": "Engine rule, default: 5 or more of Sun through Pluto plus Rising in this modality",
+      "recognizable_behavior": "You start things.",
+      "pressure_response": "Starting without finishing.",
+      "choice_point": "What deserves finishing?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.modality_heavy.fixed",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_modality_heavy",
+      "title": "Fixed emphasis",
+      "trigger": "Engine rule, default: 5 or more of Sun through Pluto plus Rising in this modality",
+      "recognizable_behavior": "You persist.",
+      "pressure_response": "Holding on past usefulness.",
+      "choice_point": "What are you holding that has run its course?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.modality_heavy.mutable",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_modality_heavy",
+      "title": "Mutable emphasis",
+      "trigger": "Engine rule, default: 5 or more of Sun through Pluto plus Rising in this modality",
+      "recognizable_behavior": "You adapt.",
+      "pressure_response": "Scattered effort and no firm position.",
+      "choice_point": "What do you actually want?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house1",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 1",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on identity and how you approach things.",
+      "choice_point": "Who are you when you are not initiating?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house2",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 2",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on money, resources, and worth.",
+      "choice_point": "What is enough?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house3",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 3",
+      "house": 3,
+      "house_domain": "Communication and daily learning",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on communication, learning, and nearby relationships.",
+      "choice_point": "What do you want to say?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house4",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 4",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on home, family, and roots.",
+      "choice_point": "What is your own base?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house5",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 5",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on creativity, romance, and play.",
+      "choice_point": "What are you making?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house6",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 6",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on work routines, service, and health.",
+      "choice_point": "Where is the rest?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house7",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 7",
+      "house": 7,
+      "house_domain": "Partnerships",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on partnerships.",
+      "choice_point": "What are you doing alone?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house8",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 8",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, and loss",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on intimacy, shared resources, loss, and depth.",
+      "choice_point": "What are you ready to trust?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house9",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 9",
+      "house": 9,
+      "house_domain": "Belief, travel, and higher learning",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on belief, travel, and meaning.",
+      "choice_point": "What do you believe because you chose it?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house10",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 10",
+      "house": 10,
+      "house_domain": "Career and public role",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on career and public role.",
+      "choice_point": "Who are you off the clock?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house11",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 11",
+      "house": 11,
+      "house_domain": "Community and long-term hopes",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on friends, groups, and long-term hopes.",
+      "choice_point": "What do you want for yourself?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.house_cluster.house12",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_house_cluster",
+      "title": "Emphasis on house 12",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, and the unseen",
+      "trigger": "Engine rule, default: 3 or more planets (Sun through Pluto) in this house",
+      "recognizable_behavior": "Much of your life concentrates on rest, privacy, and what is unseen.",
+      "choice_point": "What do you need to bring into the open?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house1",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 1",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through self-initiative.",
+      "choice_point": "What do you want, apart from what is asked?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house2",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 2",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through money and what you build.",
+      "choice_point": "What are you building toward?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house3",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 3",
+      "house": 3,
+      "house_domain": "Communication and daily learning",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through communication and learning.",
+      "choice_point": "What are you learning?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house4",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 4",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through home and roots.",
+      "choice_point": "What do you need to settle?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house5",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 5",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through creativity and joy.",
+      "choice_point": "What do you want to make?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house6",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 6",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through work and routine.",
+      "choice_point": "Does the work serve the direction?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house7",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 7",
+      "house": 7,
+      "house_domain": "Partnerships",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through partnerships.",
+      "choice_point": "What do you decide alone?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house8",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 8",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, and loss",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through shared resources and depth.",
+      "choice_point": "What do you want to merge, and what do you keep?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house9",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 9",
+      "house": 9,
+      "house_domain": "Belief, travel, and higher learning",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through belief and exploration.",
+      "choice_point": "What are you reaching for?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house10",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 10",
+      "house": 10,
+      "house_domain": "Career and public role",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through career and public role.",
+      "choice_point": "What do you want to be known for?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house11",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 11",
+      "house": 11,
+      "house_domain": "Community and long-term hopes",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through community and long-term goals.",
+      "choice_point": "What are you building with others?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pattern.chart_ruler.house12",
+      "version": "8.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pattern_chart_ruler",
+      "title": "Chart ruler in house 12",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, and the unseen",
+      "trigger": "Planet that rules the Rising sign, located in this house",
+      "recognizable_behavior": "Your direction runs through private work, rest, and the unseen.",
+      "choice_point": "What do you want that you have not said?",
+      "requires_birth_time": true,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    }
+  ]
+}

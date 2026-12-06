@@ -1,0 +1,95 @@
+{
+  "library": "CM Align Astrology Library",
+  "section": "Style layer: voice, template, synthesis rules",
+  "version": "1.0.0",
+  "status": "draft",
+  "voice": [
+    "Professional but raw, direct, grounded, human.",
+    "Describe behavior a person would recognize, not a mood or a cosmic mood.",
+    "Say what the pattern costs, not only what it gives.",
+    "Use plain words. Short sentences. One idea per sentence.",
+    "Address the reader as you. Never assume events in their life.",
+    "Name the basis in parentheses after a claim, for example (Moon in Libra).",
+    "Keep contradictions. Explain the pull instead of resolving it.",
+    "Use the word alignment at most once, and only if it fits."
+  ],
+  "banned_phrases": [
+    "the universe",
+    "divine timing",
+    "cosmic",
+    "destined",
+    "meant to be",
+    "manifest",
+    "journey",
+    "healing journey",
+    "energy shift",
+    "trust the process",
+    "the stars say",
+    "you will",
+    "this will happen"
+  ],
+  "template": [
+    {
+      "section": "Core Message",
+      "rule": "2 to 3 sentences. The central tension or theme. Must be traceable to at least two supplied placements."
+    },
+    {
+      "section": "The Pattern",
+      "rule": "One short paragraph per theme, max 3 themes. Merge entries that say similar things into one theme."
+    },
+    {
+      "section": "Where It Pulls",
+      "rule": "Name the real tension between two placements. Say what each side wants."
+    },
+    {
+      "section": "Where It Works",
+      "rule": "Strengths from the supplied entries only. Specific, not flattering."
+    },
+    {
+      "section": "Your Choice Point",
+      "rule": "One question the reader can act on. Drawn from a supplied choice_point or a combination of two."
+    },
+    {
+      "section": "Try This",
+      "rule": "One small experiment, under one sentence, doable in a day."
+    },
+    {
+      "section": "Check-in",
+      "rule": "One journal question from a supplied journal_prompt."
+    }
+  ],
+  "tiers": {
+    "snapshot": {
+      "inputs": "Sun, Moon, Rising",
+      "words": "200 to 280"
+    },
+    "blueprint": {
+      "inputs": "Snapshot plus Mercury, Venus, Mars, Midheaven",
+      "words": "350 to 480"
+    },
+    "full": {
+      "inputs": "Blueprint plus houses, aspects, chart patterns, Jupiter and Saturn",
+      "words": "550 to 750"
+    },
+    "note": "Tier names and word counts are proposals."
+  },
+  "synthesis_rules": [
+    "Use only supplied entries. Never add a placement.",
+    "Every personal claim must map to a supplied factor. Show it in parentheses.",
+    "Merge repeated themes. Do not say the same thing three times.",
+    "Generational placements (Uranus, Neptune, Pluto, and Jupiter and Saturn signs) are context. Never present them as unique traits.",
+    "Do not use houses, Rising, Midheaven, Descendant or chart ruler unless birth time is marked reliable.",
+    "If two entries disagree, explain the tension. Do not average them.",
+    "Do not predict events, diagnose, or claim anything about another person.",
+    "End with the limits line, always."
+  ],
+  "limits_line": "Placements describe tendencies. They are not predictions or diagnoses.",
+  "validation": [
+    "All required sections present, in order.",
+    "Every parenthetical basis matches a supplied placement.",
+    "No banned phrases.",
+    "Word count inside the tier range.",
+    "Limits line present.",
+    "No placement named that was not supplied."
+  ]
+}

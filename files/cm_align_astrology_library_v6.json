@@ -1,0 +1,1490 @@
+{
+  "library": "CM Align Astrology Library",
+  "section": "v6 Uranus, Neptune, Pluto in signs and houses",
+  "version": "6.0.0",
+  "status": "approved",
+  "note": "Sign entries cover only signs these planets occupied in the lifetimes of likely users. A missing entry shows nothing.",
+  "entries": [
+    {
+      "id": "natal.uranus.aries",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars",
+      "recognizable_behavior": "Impulsive independence. You break from authority fast.",
+      "choice_point": "Break away, or build something to break toward?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.taurus",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "ruler": "Venus",
+      "recognizable_behavior": "Restlessness around money, comfort, and what counts as stable.",
+      "choice_point": "What security are you willing to rebuild?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.gemini",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "New ways of thinking and talking. Quick-switching minds.",
+      "choice_point": "Which idea deserves staying power?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.cancer",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon",
+      "recognizable_behavior": "Unconventional views of home and family.",
+      "choice_point": "What does family mean to you, apart from what you were given?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.leo",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "recognizable_behavior": "Self-expression that refuses to follow the script.",
+      "choice_point": "Be original, or be recognized?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.virgo",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "New approaches to work, health, and routine.",
+      "choice_point": "Which routine has outlived its use?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.libra",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "recognizable_behavior": "Unconventional views of relationships and fairness.",
+      "choice_point": "What do you want from commitment that nobody modeled?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.scorpio",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto",
+      "recognizable_behavior": "Sudden change around trust, power, and what stays hidden.",
+      "choice_point": "What truth are you resisting?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.sagittarius",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "recognizable_behavior": "Rethinking belief, freedom, and what is worth chasing.",
+      "choice_point": "What belief did you inherit rather than choose?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.capricorn",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "recognizable_behavior": "Questioning institutions, structure, and how success is defined.",
+      "choice_point": "Which structure deserves keeping?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.aquarius",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus",
+      "recognizable_behavior": "A strong independent streak and fresh ideas about community and the future.",
+      "choice_point": "Who do you build with?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.pisces",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_sign",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Jupiter / Neptune",
+      "recognizable_behavior": "Unconventional spirituality, imagination, and ways of coping.",
+      "choice_point": "What are you dissolving, and what are you avoiding?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.aries",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_sign",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars",
+      "recognizable_behavior": "Idealizing independence and new beginnings.",
+      "choice_point": "Is the vision clear, or only inspiring?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.leo",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_sign",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "recognizable_behavior": "Idealizing creativity, glamour, and being admired.",
+      "choice_point": "What is real behind the image?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.virgo",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_sign",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "Idealizing usefulness and purity, with confusion around work, health, and service.",
+      "choice_point": "What does good enough look like?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.libra",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_sign",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "recognizable_behavior": "Idealizing romance and harmony, with blurred lines in partnership.",
+      "choice_point": "Is this the person, or the picture?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.scorpio",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_sign",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto",
+      "recognizable_behavior": "Fascination with the hidden and with intimacy, and blurred lines around trust.",
+      "choice_point": "What do you see, and what are you projecting?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.sagittarius",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_sign",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "recognizable_behavior": "Idealizing meaning, travel, and belief. Seeking something larger.",
+      "choice_point": "What proof would you accept?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.capricorn",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_sign",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "recognizable_behavior": "Dissolving old structures and old ideas of success.",
+      "choice_point": "What would success mean if no one saw it?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.aquarius",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_sign",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus",
+      "recognizable_behavior": "Idealizing community, technology, and the future, with confusion about real connection.",
+      "choice_point": "Who is real here, and who is an idea?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.pisces",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_sign",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Jupiter / Neptune",
+      "recognizable_behavior": "Heightened sensitivity and imagination, with blurred boundaries.",
+      "choice_point": "What is yours to feel?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.cancer",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_sign",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon",
+      "recognizable_behavior": "Deep change around family, safety, and belonging.",
+      "choice_point": "What are you protecting, and from what?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.leo",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_sign",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "recognizable_behavior": "Transformation around self-expression, authority, and pride.",
+      "choice_point": "What do you do with power when you have it?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.virgo",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_sign",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "Transformation around work, health, and usefulness.",
+      "choice_point": "What would you change if you stopped trying to be useful?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.libra",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_sign",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "recognizable_behavior": "Transformation around relationships, fairness, and power in partnership.",
+      "choice_point": "Where is the power in this relationship?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.scorpio",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_sign",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto",
+      "recognizable_behavior": "Intensity around trust, control, secrecy, and what people hide.",
+      "choice_point": "What will you let go of?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.sagittarius",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_sign",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "recognizable_behavior": "Transformation around belief, truth, and freedom.",
+      "choice_point": "Who benefits from what you believe?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.capricorn",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_sign",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "recognizable_behavior": "Transformation around structure, authority, and institutions.",
+      "choice_point": "Who holds power here, and how are you using yours?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.aquarius",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_sign",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus",
+      "recognizable_behavior": "Transformation around community, technology, and the individual versus the group.",
+      "choice_point": "What are you willing to give up for belonging?",
+      "requires_birth_time": false,
+      "shared_by_cohort": true,
+      "cohort_note": "This sign is shared by everyone born in the same several years. It describes a generational theme, not a personal trait.",
+      "interpretation_limits": [
+        "Generational placement. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house1",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "recognizable_behavior": "You change often and resist being defined.",
+      "choice_point": "Be unpredictable, or be known?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house2",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "recognizable_behavior": "Income and values can shift suddenly.",
+      "choice_point": "What is stable here, and what is only familiar?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house3",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 3,
+      "house_domain": "Communication and daily learning",
+      "recognizable_behavior": "Fast, unconventional thinking and a restless mind.",
+      "choice_point": "Which idea will you finish?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house4",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "recognizable_behavior": "Home or family life has been unconventional or unstable.",
+      "choice_point": "What does stability need to include for you?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house5",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "recognizable_behavior": "Unusual romance and creative style. You bore easily.",
+      "choice_point": "Excitement, or depth?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house6",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "recognizable_behavior": "Routines break and change, and work needs freedom.",
+      "choice_point": "What structure would you actually keep?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house7",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 7,
+      "house_domain": "Partnerships",
+      "recognizable_behavior": "You want freedom in relationships and attract unconventional partners.",
+      "choice_point": "How much closeness can you hold?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house8",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, and loss",
+      "recognizable_behavior": "Sudden shifts in shared resources and intimacy.",
+      "choice_point": "What are you unwilling to depend on?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house9",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 9,
+      "house_domain": "Belief, travel, and higher learning",
+      "recognizable_behavior": "Unconventional beliefs and a need for freedom of thought.",
+      "choice_point": "Question it, or abandon it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house10",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 10,
+      "house_domain": "Career and public role",
+      "recognizable_behavior": "Career changes and independence at work.",
+      "choice_point": "What would you do if no boss set the terms?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house11",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 11,
+      "house_domain": "Community and long-term hopes",
+      "recognizable_behavior": "Unusual friends and causes. You belong on your own terms.",
+      "choice_point": "Who accepts you as you are?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.uranus.house12",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "uranus_in_house",
+      "body": "Uranus",
+      "body_role": "Disruption and independence: where you break pattern.",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, and the unseen",
+      "recognizable_behavior": "Hidden restlessness and sudden insight in solitude.",
+      "choice_point": "What are you not admitting needs to change?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house1",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "recognizable_behavior": "You come across as soft and hard to pin down.",
+      "choice_point": "Who are you when nobody is reading you?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house2",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "recognizable_behavior": "Unclear boundaries around money and worth.",
+      "choice_point": "What is the number, and what is the hope?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house3",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 3,
+      "house_domain": "Communication and daily learning",
+      "recognizable_behavior": "Imaginative, intuitive thinking with fuzzy details.",
+      "choice_point": "Verify, or trust?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house4",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "recognizable_behavior": "Family and home are idealized or unclear.",
+      "choice_point": "What was real about home?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house5",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "recognizable_behavior": "Romantic idealism and creative inspiration.",
+      "choice_point": "What is this, apart from how it feels?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house6",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "recognizable_behavior": "Vague routines and body sensitivities.",
+      "choice_point": "What does your body say, and have you listened?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house7",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 7,
+      "house_domain": "Partnerships",
+      "recognizable_behavior": "You idealize partners.",
+      "choice_point": "What do they actually do?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house8",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, and loss",
+      "recognizable_behavior": "Blurred boundaries in intimacy and shared money.",
+      "choice_point": "What are you sharing that you have not agreed to?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house9",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 9,
+      "house_domain": "Belief, travel, and higher learning",
+      "recognizable_behavior": "Spiritual searching and idealized beliefs.",
+      "choice_point": "What are you following, and why?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house10",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 10,
+      "house_domain": "Career and public role",
+      "recognizable_behavior": "Unclear career direction, or a public image that is hard to define.",
+      "choice_point": "What do you actually want to do?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house11",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 11,
+      "house_domain": "Community and long-term hopes",
+      "recognizable_behavior": "You idealize friends and groups.",
+      "choice_point": "Who has shown up?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.neptune.house12",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "neptune_in_house",
+      "body": "Neptune",
+      "body_role": "Imagination and idealism: where lines blur.",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, and the unseen",
+      "recognizable_behavior": "A rich private inner life, with escape and retreat.",
+      "choice_point": "Rest, or hide?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house1",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 1,
+      "house_domain": "Self-presentation and approach",
+      "recognizable_behavior": "Intense presence and repeated reinvention.",
+      "choice_point": "What are you ready to shed?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house2",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 2,
+      "house_domain": "Money, resources, and self-worth",
+      "recognizable_behavior": "An intense relationship with money and worth, and a need to control resources.",
+      "choice_point": "What does money control in your life?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house3",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 3,
+      "house_domain": "Communication and daily learning",
+      "recognizable_behavior": "Persuasive, probing communication.",
+      "choice_point": "Say it to inform, or to influence?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house4",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 4,
+      "house_domain": "Home, family, and roots",
+      "recognizable_behavior": "Deep family patterns and power dynamics at home.",
+      "choice_point": "What pattern ends with you?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house5",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 5,
+      "house_domain": "Creativity, romance, play, and risk",
+      "recognizable_behavior": "Intensity in romance and creation, and a need for control.",
+      "choice_point": "What are you not willing to risk?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house6",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 6,
+      "house_domain": "Work routines, health habits, and service",
+      "recognizable_behavior": "Compulsion around work and routine. Change comes through habits.",
+      "choice_point": "What are you forcing?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house7",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 7,
+      "house_domain": "Partnerships",
+      "recognizable_behavior": "Power struggles and intense bonds in partnership.",
+      "choice_point": "Who controls this?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house8",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 8,
+      "house_domain": "Shared resources, intimacy, and loss",
+      "recognizable_behavior": "Deep bonds around trust, loss, and shared power.",
+      "choice_point": "What are you afraid to lose?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house9",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 9,
+      "house_domain": "Belief, travel, and higher learning",
+      "recognizable_behavior": "Beliefs transformed by crisis, and conviction that can turn rigid.",
+      "choice_point": "What changed your mind, and what has not?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house10",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 10,
+      "house_domain": "Career and public role",
+      "recognizable_behavior": "A strong drive for authority and public impact.",
+      "choice_point": "What do you want power for?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house11",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 11,
+      "house_domain": "Community and long-term hopes",
+      "recognizable_behavior": "Intense groups and power in friendships.",
+      "choice_point": "Who has influence over you?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.pluto.house12",
+      "version": "6.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "pluto_in_house",
+      "body": "Pluto",
+      "body_role": "Power and change: where you transform or hold on.",
+      "house": 12,
+      "house_domain": "Rest, withdrawal, and the unseen",
+      "recognizable_behavior": "Buried material that surfaces when you are alone.",
+      "choice_point": "What are you carrying that is not yours?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Requires reliable birth time. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,1182 @@
+{
+  "library": "CM Align Astrology Library",
+  "version": "0.1.0",
+  "status": "draft",
+  "zodiac": "tropical",
+  "notes": [
+    "Original CM Align writing. Drafts, not reviewed.",
+    "Entries explain a calculated placement. They never calculate it.",
+    "Rising entries require reliable birth time.",
+    "Placement text is context, not prediction or diagnosis."
+  ],
+  "signs": [
+    {
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars"
+    },
+    {
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "ruler": "Venus"
+    },
+    {
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "ruler": "Mercury"
+    },
+    {
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon"
+    },
+    {
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun"
+    },
+    {
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury"
+    },
+    {
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus"
+    },
+    {
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto"
+    },
+    {
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter"
+    },
+    {
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn"
+    },
+    {
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus"
+    },
+    {
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Jupiter / Neptune"
+    }
+  ],
+  "planets": [
+    {
+      "planet": "Sun",
+      "function": "Identity and direction.",
+      "question": "What am I here to express?"
+    },
+    {
+      "planet": "Moon",
+      "function": "Emotional needs and habits.",
+      "question": "What helps me settle, and what do I do when I cannot?"
+    },
+    {
+      "planet": "Mercury",
+      "function": "How you think, talk, and process information.",
+      "question": "How do I explain this to myself?"
+    },
+    {
+      "planet": "Venus",
+      "function": "What you value and how you connect.",
+      "question": "What do I want, and how do I ask for it?"
+    },
+    {
+      "planet": "Mars",
+      "function": "How you act, push, and respond to resistance.",
+      "question": "What do I do when I want something or get blocked?"
+    },
+    {
+      "planet": "Jupiter",
+      "function": "Where you expand, trust, and look for meaning.",
+      "question": "Where am I overpromising, and where am I under-trusting?"
+    },
+    {
+      "planet": "Saturn",
+      "function": "Responsibility, limits, and what you build slowly.",
+      "question": "What requires discipline, and what am I carrying out of fear?"
+    },
+    {
+      "planet": "Uranus",
+      "function": "Disruption, independence, and breaking pattern.",
+      "question": "What no longer fits?"
+    },
+    {
+      "planet": "Neptune",
+      "function": "Imagination, idealism, and blurred lines.",
+      "question": "What am I idealizing, or avoiding seeing?"
+    },
+    {
+      "planet": "Pluto",
+      "function": "Power, control, and deep change.",
+      "question": "What am I holding onto because letting go feels like losing?"
+    }
+  ],
+  "houses": [
+    {
+      "house": 1,
+      "domain": "Self-presentation and approach",
+      "question": "How do I begin things?",
+      "requires_birth_time": true
+    },
+    {
+      "house": 2,
+      "domain": "Money, resources, and self-worth",
+      "question": "What do I value and what do I rely on?",
+      "requires_birth_time": true
+    },
+    {
+      "house": 3,
+      "domain": "Communication, siblings, short trips, daily learning",
+      "question": "What am I saying, and who is hearing it?",
+      "requires_birth_time": true
+    },
+    {
+      "house": 4,
+      "domain": "Home, family, and roots",
+      "question": "Where do I feel grounded?",
+      "requires_birth_time": true
+    },
+    {
+      "house": 5,
+      "domain": "Creativity, romance, play, and risk",
+      "question": "What do I make or enjoy without needing a reason?",
+      "requires_birth_time": true
+    },
+    {
+      "house": 6,
+      "domain": "Work routines, health habits, and service",
+      "question": "What does my daily structure support?",
+      "requires_birth_time": true
+    },
+    {
+      "house": 7,
+      "domain": "Partnerships and committed one-to-one relationships",
+      "question": "What do I look for in other people, and what do I hand over?",
+      "requires_birth_time": true
+    },
+    {
+      "house": 8,
+      "domain": "Shared resources, intimacy, debt, and loss",
+      "question": "What do I trust others with?",
+      "requires_birth_time": true
+    },
+    {
+      "house": 9,
+      "domain": "Belief, long-distance travel, higher learning, and meaning",
+      "question": "What do I believe, and what has tested it?",
+      "requires_birth_time": true
+    },
+    {
+      "house": 10,
+      "domain": "Career, public role, and reputation",
+      "question": "What am I known for, and is it what I want?",
+      "requires_birth_time": true
+    },
+    {
+      "house": 11,
+      "domain": "Community, friendships, and long-term hopes",
+      "question": "Who is on my side, and what future am I building toward?",
+      "requires_birth_time": true
+    },
+    {
+      "house": 12,
+      "domain": "Rest, withdrawal, hidden patterns, and the unseen",
+      "question": "What do I do alone that I do not discuss?",
+      "requires_birth_time": true
+    }
+  ],
+  "aspects": [
+    {
+      "aspect": "Conjunction",
+      "angle": 0,
+      "nature": "Two factors merge and act as one. Hard to separate, can overwhelm either.",
+      "question": "Which of the two do I lead with?"
+    },
+    {
+      "aspect": "Sextile",
+      "angle": 60,
+      "nature": "Two factors cooperate with a little effort. Opportunity that needs to be used.",
+      "question": "What opening am I not using?"
+    },
+    {
+      "aspect": "Square",
+      "angle": 90,
+      "nature": "Two factors pull in different directions. Friction that forces action.",
+      "question": "What is this tension asking me to change?"
+    },
+    {
+      "aspect": "Trine",
+      "angle": 120,
+      "nature": "Two factors flow easily. A strength that can be taken for granted.",
+      "question": "What comes easily that I have not developed?"
+    },
+    {
+      "aspect": "Opposition",
+      "angle": 180,
+      "nature": "Two factors face each other. Swinging between extremes until balanced.",
+      "question": "How do I hold both instead of swinging?"
+    }
+  ],
+  "entries": [
+    {
+      "id": "natal.sun.aries",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars",
+      "recognizable_behavior": "You identify yourself through initiative. Waiting for permission feels like losing time.",
+      "constructive_expression": "You start things other people only discuss.",
+      "pressure_response": "Speed can stand in for deciding. You launch, then find the cost later.",
+      "choice_point": "Move now, or confirm the one fact that would change the plan?",
+      "journal_prompt": "What did I start today because stopping felt harder than thinking?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.sun.taurus",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "ruler": "Venus",
+      "recognizable_behavior": "You build identity through what lasts: routines, things you own, people you can rely on.",
+      "constructive_expression": "You are dependable and hard to rush into a bad deal.",
+      "pressure_response": "Stability turns into refusing change after the situation has already changed.",
+      "choice_point": "Is this worth keeping, or only familiar?",
+      "journal_prompt": "What am I holding because it is mine, not because it works?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.sun.gemini",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You understand things by talking, testing, and comparing versions.",
+      "constructive_expression": "You adapt quickly and connect ideas other people keep separate.",
+      "pressure_response": "Interest outruns follow-through. You know a lot about things you never finished.",
+      "choice_point": "Gather one more angle, or finish with what you have?",
+      "journal_prompt": "What did I learn about today that I did not use?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.sun.cancer",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon",
+      "recognizable_behavior": "You organize your life around who and what you protect.",
+      "constructive_expression": "You notice need before it is stated.",
+      "pressure_response": "Protection turns into control, and caring turns into keeping score.",
+      "choice_point": "Are you helping because it is needed, or because stepping back feels unsafe?",
+      "journal_prompt": "Who did I take care of today who did not ask?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.sun.leo",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "recognizable_behavior": "You need to create and to have it acknowledged as yours. That is not the same as wanting applause.",
+      "constructive_expression": "Generosity, warmth, and willingness to be seen.",
+      "pressure_response": "Being overlooked hurts more than you admit, and pride stops you from asking.",
+      "choice_point": "Ask for recognition directly, or perform until someone offers it?",
+      "journal_prompt": "What did I want credit for today, and did I say so?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.sun.virgo",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You define yourself through being useful and getting things right.",
+      "constructive_expression": "Precision, discernment, and reliability.",
+      "pressure_response": "Standards that never relax. Done is rarely good enough, including for you.",
+      "choice_point": "Improve it again, or call it finished?",
+      "journal_prompt": "What did I fix today that was already good enough?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.sun.libra",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "recognizable_behavior": "You see yourself through relationships and fairness.",
+      "constructive_expression": "You find terms people can live with.",
+      "pressure_response": "Weighing both sides delays the decision until someone else makes it.",
+      "choice_point": "Is this fair, or only comfortable?",
+      "journal_prompt": "What decision did I leave open to avoid a disagreement?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.sun.scorpio",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto",
+      "recognizable_behavior": "You go for what is underneath: motives, leverage, what people are not saying.",
+      "constructive_expression": "Intensity, focus, and not flinching from hard truths.",
+      "pressure_response": "Testing people and withholding turns closeness into a trial.",
+      "choice_point": "Ask directly, or test them?",
+      "journal_prompt": "What did I hold back today to see what they would do?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.sun.sagittarius",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "recognizable_behavior": "You need room, meaning, and somewhere to go.",
+      "constructive_expression": "Optimism and the ability to see the larger picture.",
+      "pressure_response": "Commitments start to feel like confinement. You promise freely, then want out.",
+      "choice_point": "Is the restlessness information, or avoidance?",
+      "journal_prompt": "What did I promise that I had already outgrown?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.sun.capricorn",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "recognizable_behavior": "You measure yourself by what you build and whether it holds.",
+      "constructive_expression": "Discipline, patience, and long-range planning.",
+      "pressure_response": "Work becomes proof you are worthwhile, and rest looks like falling behind.",
+      "choice_point": "Is this effort building something, or earning approval?",
+      "journal_prompt": "What did I do today only to prove I could?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.sun.aquarius",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus",
+      "recognizable_behavior": "You think for yourself and need to know why a rule exists.",
+      "constructive_expression": "Independence and original thinking.",
+      "pressure_response": "Detachment protects you from conformity and from closeness.",
+      "choice_point": "Is this independence, or distance?",
+      "journal_prompt": "Where did I choose being different over being present?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.sun.pisces",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "sun_in_sign",
+      "body": "Sun",
+      "body_role": "Core identity: what you are working to express.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Jupiter / Neptune",
+      "recognizable_behavior": "You absorb the atmosphere around you and make meaning from it.",
+      "constructive_expression": "Imagination, compassion, and sensitivity to what goes unsaid.",
+      "pressure_response": "Boundaries blur. You carry what is not yours and avoid what is.",
+      "choice_point": "Is this mine to carry?",
+      "journal_prompt": "Whose feelings did I treat as mine today?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.aries",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars",
+      "recognizable_behavior": "You settle by acting. Sitting with a feeling is worse than doing something about it.",
+      "constructive_expression": "You recover fast and do not carry grudges you have already confronted.",
+      "pressure_response": "Irritation arrives before the reason does, and other people get the heat.",
+      "choice_point": "Say what is wrong now, or after you know what it is?",
+      "journal_prompt": "What did I react to before I understood it?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.taurus",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "ruler": "Venus",
+      "recognizable_behavior": "You settle through the body and the senses: food, rest, quiet, a predictable day.",
+      "constructive_expression": "You are steadying for other people.",
+      "pressure_response": "Disruption lands physically before you can explain it, and you dig in instead of adjusting.",
+      "choice_point": "Protect the routine, or ask what the interruption is telling you?",
+      "journal_prompt": "What did my body ask for today that I postponed?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.gemini",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You settle by naming things. A feeling you can describe is one you can handle.",
+      "constructive_expression": "You can explain emotion without drama.",
+      "pressure_response": "Explaining a feeling can replace having it, and it comes back unprocessed.",
+      "choice_point": "Are you describing it, or feeling it?",
+      "journal_prompt": "What did I talk around today?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.cancer",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon",
+      "recognizable_behavior": "You settle when you feel safe: familiar people, familiar places, nobody pushing.",
+      "constructive_expression": "Deep loyalty and a long memory for what mattered.",
+      "pressure_response": "Hurt gets stored and comes back later, usually sideways.",
+      "choice_point": "Name the hurt now, or let it harden into distance?",
+      "journal_prompt": "What did I take personally today, and was it meant that way?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.leo",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "recognizable_behavior": "You settle when you feel valued and loved openly.",
+      "constructive_expression": "You give affection without hedging.",
+      "pressure_response": "Feeling unappreciated turns into a show of being fine.",
+      "choice_point": "Say it hurt, or act unbothered?",
+      "journal_prompt": "Where did I need warmth and pretend I did not?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.virgo",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You settle by sorting: lists, routines, solving the thing in front of you.",
+      "constructive_expression": "You turn worry into action.",
+      "pressure_response": "Worry rehearses problems that have not happened, and rest feels unearned.",
+      "choice_point": "Is this a task, or anxiety looking for one?",
+      "journal_prompt": "What did I worry about that I could not act on?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.libra",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "recognizable_behavior": "You settle when relationships are calm and you feel considered.",
+      "constructive_expression": "You make hard conversations easier to enter.",
+      "pressure_response": "You soften an objection until it no longer sounds like one.",
+      "choice_point": "Are you choosing the agreement, or relief from the conversation?",
+      "journal_prompt": "Where did I keep things pleasant today, and what did it cost?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.scorpio",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto",
+      "recognizable_behavior": "You settle when you trust someone completely, or no one at all.",
+      "constructive_expression": "Deep loyalty. You do not do shallow.",
+      "pressure_response": "Trust breaks hard and recovers slowly. You can keep the record long after the apology.",
+      "choice_point": "Release this, or keep it as protection?",
+      "journal_prompt": "What am I still keeping a record of?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.sagittarius",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "recognizable_behavior": "You settle with freedom, movement, and honest conversation.",
+      "constructive_expression": "You do not hold on to small things.",
+      "pressure_response": "Bluntness arrives before tact, and emotional weight makes you want to leave.",
+      "choice_point": "Stay through the uncomfortable part, or move on?",
+      "journal_prompt": "What did I leave a conversation to avoid feeling today?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.capricorn",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "recognizable_behavior": "You settle when responsibilities are handled and things feel under control.",
+      "constructive_expression": "You hold up under pressure.",
+      "pressure_response": "Feelings get filed under later, and need rarely gets asked for.",
+      "choice_point": "Handle it alone, or let someone help?",
+      "journal_prompt": "What did I manage alone that I could have shared?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.aquarius",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus",
+      "recognizable_behavior": "You settle with space, ideas, and room to feel without being managed.",
+      "constructive_expression": "You are steady around other people's differences.",
+      "pressure_response": "Emotion gets analyzed instead of felt, and closeness can feel like pressure.",
+      "choice_point": "Step back to think, or stay and say what is going on?",
+      "journal_prompt": "What did I intellectualize today?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.moon.pisces",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "moon_in_sign",
+      "body": "Moon",
+      "body_role": "Emotional needs: what helps you settle.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Jupiter / Neptune",
+      "recognizable_behavior": "You settle with quiet, creative time, and permission to feel without justifying it.",
+      "constructive_expression": "Empathy that does not need explaining.",
+      "pressure_response": "You take on other people's moods, and escape (sleep, scrolling, fantasy) becomes how you put them down.",
+      "choice_point": "Rest because you are tired, or leave because it is too much?",
+      "journal_prompt": "What did I escape from today?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.aries",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars",
+      "recognizable_behavior": "You enter situations directly. People know where you stand within minutes.",
+      "constructive_expression": "You make decisions easy to follow.",
+      "pressure_response": "Your first move can read as a challenge when you meant it as energy.",
+      "choice_point": "Lead with the position, or with the question?",
+      "journal_prompt": "Where did my entrance set the tone more than I intended?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.taurus",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "ruler": "Venus",
+      "recognizable_behavior": "You come across as unhurried and hard to pressure.",
+      "constructive_expression": "People trust your pace.",
+      "pressure_response": "Slowness can look like resistance, and you let that impression stand.",
+      "choice_point": "Is the delay for thinking, or for avoiding?",
+      "journal_prompt": "Where did I look immovable when I was undecided?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.gemini",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You enter through conversation and curiosity.",
+      "constructive_expression": "You put people at ease quickly.",
+      "pressure_response": "People may read you as lighter or less committed than you are.",
+      "choice_point": "Show the serious side early, or let them assume?",
+      "journal_prompt": "Where did my lightness hide how much I cared?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.cancer",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon",
+      "recognizable_behavior": "You enter cautiously, reading the room before committing.",
+      "constructive_expression": "People feel looked after around you.",
+      "pressure_response": "The guard that protects you can read as coldness before people know you.",
+      "choice_point": "Wait until it feels safe, or risk being seen sooner?",
+      "journal_prompt": "When did I pull back before anything had gone wrong?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.leo",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "recognizable_behavior": "You enter with presence. People look to you whether you intend it or not.",
+      "constructive_expression": "You make rooms warmer and more confident.",
+      "pressure_response": "People assume you are fine and stop checking.",
+      "choice_point": "Carry the room, or let someone else carry it?",
+      "journal_prompt": "Where did being the strong one leave me unsupported?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.virgo",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "recognizable_behavior": "You enter observant and prepared.",
+      "constructive_expression": "Competence people notice quickly.",
+      "pressure_response": "You can come across as critical when you are only noticing.",
+      "choice_point": "Say what you see, or say what helps?",
+      "journal_prompt": "Where did my observation land as judgment?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.libra",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "recognizable_behavior": "You enter smoothly, adjusting to the room.",
+      "constructive_expression": "People feel at ease and heard.",
+      "pressure_response": "Smoothness hides your actual position, so people do not know what you want.",
+      "choice_point": "Match the room, or state your view first?",
+      "journal_prompt": "Where did I adapt before I knew what I thought?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.scorpio",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Mars / Pluto",
+      "recognizable_behavior": "You enter guarded and observant, giving little until you have read people.",
+      "constructive_expression": "People sense depth and seriousness.",
+      "pressure_response": "The guard reads as intimidating, and people keep their distance.",
+      "choice_point": "Reveal something small first, or wait for them to?",
+      "journal_prompt": "Where did my caution look like disinterest?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.sagittarius",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "recognizable_behavior": "You enter open and direct, a little larger than the room.",
+      "constructive_expression": "People find you encouraging.",
+      "pressure_response": "Enthusiasm promises more than you have decided to do.",
+      "choice_point": "Say yes now, or after checking you mean it?",
+      "journal_prompt": "Where did my enthusiasm commit me ahead of my plan?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.capricorn",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "recognizable_behavior": "You enter composed and serious, assessing before committing.",
+      "constructive_expression": "People take you seriously immediately.",
+      "pressure_response": "Reserve reads as distance, and you get handed responsibility without being asked what you want.",
+      "choice_point": "Show a real reaction, or keep the composure?",
+      "journal_prompt": "Where did being capable make me unreachable?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.aquarius",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Saturn / Uranus",
+      "recognizable_behavior": "You enter observant and slightly apart.",
+      "constructive_expression": "You are easy to talk to without demanding anything.",
+      "pressure_response": "People read you as unreachable.",
+      "choice_point": "Join in, or keep watching?",
+      "journal_prompt": "Where did my distance decide the connection for me?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    },
+    {
+      "id": "natal.rising.pisces",
+      "version": "0.1.0",
+      "status": "draft",
+      "context": "natal",
+      "type": "rising_in_sign",
+      "body": "Rising",
+      "body_role": "Approach: how you enter situations. Requires reliable birth time.",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Jupiter / Neptune",
+      "recognizable_behavior": "You enter soft, receptive, and hard to pin down.",
+      "constructive_expression": "People feel accepted around you.",
+      "pressure_response": "You become whatever the room needs, so people never meet your preference.",
+      "choice_point": "Adapt to them, or say what you want?",
+      "journal_prompt": "Where did I blur to keep things easy?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Single placement only. Not a diagnosis, history, or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": false
+      }
+    }
+  ]
+}

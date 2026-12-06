@@ -1,0 +1,140 @@
+{
+  "library": "CM Align Astrology Library",
+  "section": "v11 Journal prompts, retrieval rules, field map",
+  "version": "11.0.0",
+  "status": "approved",
+  "house_prompts": [
+    {
+      "id": "journal.house1",
+      "house": 1,
+      "prompt": "What did I show people today, and was it what I meant to show?"
+    },
+    {
+      "id": "journal.house2",
+      "house": 2,
+      "prompt": "What did I spend, earn, or worry about today, and what did it say about what I value?"
+    },
+    {
+      "id": "journal.house3",
+      "house": 3,
+      "prompt": "What did I say today that I would say differently, and what did I leave unsaid?"
+    },
+    {
+      "id": "journal.house4",
+      "house": 4,
+      "prompt": "What did home or family ask of me today?"
+    },
+    {
+      "id": "journal.house5",
+      "house": 5,
+      "prompt": "What did I do today just because I wanted to?"
+    },
+    {
+      "id": "journal.house6",
+      "house": 6,
+      "prompt": "What did my routine give me today, and what did it cost?"
+    },
+    {
+      "id": "journal.house7",
+      "house": 7,
+      "prompt": "What did I want from another person today, and did I ask?"
+    },
+    {
+      "id": "journal.house8",
+      "house": 8,
+      "prompt": "What did I hold back today, and who did I trust with it?"
+    },
+    {
+      "id": "journal.house9",
+      "house": 9,
+      "prompt": "What did I believe today that I have not tested?"
+    },
+    {
+      "id": "journal.house10",
+      "house": 10,
+      "prompt": "What did my work ask of me today, and did I want to give it?"
+    },
+    {
+      "id": "journal.house11",
+      "house": 11,
+      "prompt": "Who did I want around today, and who did I pull away from?"
+    },
+    {
+      "id": "journal.house12",
+      "house": 12,
+      "prompt": "What did I need quiet for today?"
+    }
+  ],
+  "aspect_prompts": [
+    {
+      "id": "journal.aspect.conjunction",
+      "variant": "conjunction",
+      "prompt": "Where did these two parts of me act as one today, and was that useful?"
+    },
+    {
+      "id": "journal.aspect.hard",
+      "variant": "hard",
+      "prompt": "Where did two parts of me pull against each other today, and which one won?"
+    },
+    {
+      "id": "journal.aspect.flowing",
+      "variant": "flowing",
+      "prompt": "What came easily today that I did not use on purpose?"
+    }
+  ],
+  "transit_prompts": [
+    {
+      "id": "journal.transit.slow.conjunction",
+      "prompt": "What feels different about how I see myself right now?"
+    },
+    {
+      "id": "journal.transit.slow.hard",
+      "prompt": "Where did I feel pressure this week, and what is it asking me to change?"
+    },
+    {
+      "id": "journal.transit.slow.flowing",
+      "prompt": "What opening showed up this week, and did I use it?"
+    },
+    {
+      "id": "journal.transit.return",
+      "prompt": "What cycle am I closing, and what comes next?"
+    },
+    {
+      "id": "journal.transit.eclipse",
+      "prompt": "What has become clear since this eclipse, and what am I still avoiding?"
+    }
+  ],
+  "retrieval_rules": [
+    "Lookup is by id only. Never search text.",
+    "Take the entry's own journal_prompt when it exists. Otherwise use the matching journal.house, journal.aspect or journal.transit prompt.",
+    "Never show the same journal prompt twice within 14 days for the same user.",
+    "Never show the same transit entry twice within 7 days unless it is a station day or an eclipse.",
+    "Prefer an entry with a calculated trigger. Never show an entry without one.",
+    "If the user answered a prompt, do not repeat it. Store the answer with the prompt id, entry id, date and library version.",
+    "Only show entries with status approved.",
+    "If an entry is missing, show nothing. Never fill the gap with generated text."
+  ],
+  "field_map": {
+    "behavior": [
+      "recognizable_behavior",
+      "the_read"
+    ],
+    "strength": [
+      "constructive_expression"
+    ],
+    "pressure": [
+      "pressure_response"
+    ],
+    "choice": [
+      "choice_point"
+    ],
+    "journal": [
+      "journal_prompt",
+      "check_in"
+    ],
+    "shows_up": [
+      "where_it_may_show"
+    ]
+  },
+  "field_map_note": "Files differ in which fields they carry. The app should read each logical field by trying the listed names in order, and skip the field if none exist."
+}

@@ -1,0 +1,2028 @@
+{
+  "library": "CM Align Astrology Library",
+  "section": "v9 Aspects: Jupiter, Saturn, outer planets, angles",
+  "version": "9.0.0",
+  "status": "approved",
+  "meta": {
+    "not_written": [
+      "Flowing aspects from Uranus, Neptune and Pluto to personal planets. Decision: the page shows nothing for them. They are subtle and generational.",
+      "Aspects between the outer planets.",
+      "Aspects other than conjunction to the Ascendant and Midheaven."
+    ],
+    "note": "Outer-planet aspects are marked generational. Do not present them as unique traits."
+  },
+  "entries": [
+    {
+      "id": "natal.aspect.jupiter_sun.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Sun",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Optimism and identity are fused. You expect things to work out, and often make them.",
+      "choice_point": "Is the confidence earned, or assumed?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_sun.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Sun",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Your ambitions outgrow your plan. You take on more than you can carry.",
+      "choice_point": "What can you drop?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_sun.flowing",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Sun",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Goodwill and opportunity follow you, and it is easy to coast.",
+      "choice_point": "What do you build with the opening?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_moon.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Moon",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "You feel generously and react big. Emotions grow once you notice them.",
+      "choice_point": "Is this feeling this large, or am I inflating it?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_moon.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Moon",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Emotional excess: overindulging or overpromising to feel better.",
+      "choice_point": "What are you feeding when you overdo it?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_moon.flowing",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Moon",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Emotional optimism and a sense that things will be okay.",
+      "choice_point": "Who benefits from your steadiness?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_mercury.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Mercury",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Big ideas and big talk. Your thinking runs ahead of the facts.",
+      "choice_point": "What have you checked?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_mercury.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Mercury",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "You promise more than you know, and talk outruns detail.",
+      "choice_point": "Which claim needs proof?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_mercury.flowing",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Mercury",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Good judgment and a wide view. You explain well.",
+      "choice_point": "What are you learning to share?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_venus.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Venus",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Generous in love and spending. You want more of what feels good.",
+      "choice_point": "Is this generous, or indulgent?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_venus.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Venus",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Overspending, overindulging, or promising more than you offer in love.",
+      "choice_point": "What are you buying to feel loved?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_venus.flowing",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Venus",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Warmth and easy affection.",
+      "choice_point": "What do you do with the ease?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_mars.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Mars",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Big drive and appetite for action. Confidence arrives before the plan.",
+      "choice_point": "What is the plan?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_mars.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Mars",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Overreach: pushing too hard and taking too many risks.",
+      "choice_point": "What if this takes twice as long?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_mars.flowing",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Mars",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Courage with good timing. You act with confidence and it works.",
+      "choice_point": "What are you not attempting because it comes easily?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_sun.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Sun",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Identity is serious and earned. You felt the weight of responsibility early.",
+      "choice_point": "What is yours to carry?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_sun.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Sun",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Self-criticism and doubt. You feel held back by duty or authority.",
+      "choice_point": "Whose standard is this?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_sun.flowing",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Sun",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Discipline supports who you are. You build steadily.",
+      "choice_point": "What are you building?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_moon.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Moon",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Feelings are guarded and managed. You learned to control emotion young.",
+      "choice_point": "What do you feel when you stop managing it?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_moon.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Moon",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Emotional restriction: coldness, fear of need, or feeling unsupported.",
+      "choice_point": "What do you need that you do not ask for?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_moon.flowing",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Moon",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Emotional steadiness. You stay calm under pressure.",
+      "choice_point": "What does the calm cost?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_mercury.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Mercury",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Careful, serious thinking. You speak little and mean it.",
+      "choice_point": "What do you say once you are sure?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_mercury.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Mercury",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Doubt about your own voice and fear of saying the wrong thing.",
+      "choice_point": "Say it imperfectly, or not at all?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_mercury.flowing",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Mercury",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Structured thinking and good judgment.",
+      "choice_point": "Where do you apply it?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_venus.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Venus",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Love is serious and slow. You commit carefully and hold warmth back.",
+      "choice_point": "Is this caution, or fear?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_venus.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Venus",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Feeling unlovable or unrewarded. Love comes with conditions.",
+      "choice_point": "What conditions have you set?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_venus.flowing",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Venus",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Loyalty and lasting bonds.",
+      "choice_point": "What are you committed to?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_mars.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Mars",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Controlled drive. You work hard and hold anger down.",
+      "choice_point": "What are you holding in?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_mars.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Mars",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Frustration. Effort meets resistance and anger turns inward.",
+      "choice_point": "Where does the anger go?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.saturn_mars.flowing",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Saturn",
+      "body_b": "Mars",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Disciplined effort. You work steadily toward goals.",
+      "choice_point": "What is the goal?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_saturn.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Saturn",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Growth and caution are one mechanism. You expand slowly and keep what holds.",
+      "choice_point": "Are you building, or waiting?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_saturn.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Saturn",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Expansion and restriction fight. You swing between risk and caution.",
+      "choice_point": "Which voice are you listening to?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.jupiter_saturn.flowing",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Jupiter",
+      "body_b": "Saturn",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Realistic optimism. You plan ambitiously and keep it grounded.",
+      "choice_point": "What does the plan need next?",
+      "requires_birth_time": false,
+      "generational": false,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.uranus_sun.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Uranus",
+      "body_b": "Sun",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "A strong need for independence. Identity breaks pattern.",
+      "choice_point": "What are you free to do, and what are you avoiding?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.uranus_sun.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Uranus",
+      "body_b": "Sun",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Restless friction with authority and routine.",
+      "choice_point": "What do you keep delaying changing?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.uranus_moon.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Uranus",
+      "body_b": "Moon",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Emotional restlessness and a need for space.",
+      "choice_point": "Space from what?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.uranus_moon.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Uranus",
+      "body_b": "Moon",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Mood swings and sudden shifts in comfort.",
+      "choice_point": "What is unsettled?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.uranus_mercury.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Uranus",
+      "body_b": "Mercury",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Original, fast thinking.",
+      "choice_point": "Which idea survives the week?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.uranus_mercury.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Uranus",
+      "body_b": "Mercury",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Nervous, sudden thinking. You speak before you filter.",
+      "choice_point": "What did you say to shock?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.uranus_venus.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Uranus",
+      "body_b": "Venus",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Unconventional attraction. Excitement over stability.",
+      "choice_point": "What do you want from closeness?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.uranus_venus.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Uranus",
+      "body_b": "Venus",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Sudden attractions and breaks.",
+      "choice_point": "Excitement, or depth?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.uranus_mars.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Uranus",
+      "body_b": "Mars",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Explosive energy and acting on impulse.",
+      "choice_point": "Where does the energy go?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.uranus_mars.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Uranus",
+      "body_b": "Mars",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Impatience and sudden anger.",
+      "choice_point": "What can you do before you react?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.neptune_sun.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Neptune",
+      "body_b": "Sun",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Idealism, sensitivity, and a blurry sense of self.",
+      "choice_point": "Who are you, apart from what others need?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.neptune_sun.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Neptune",
+      "body_b": "Sun",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Confusion about direction, and escapism.",
+      "choice_point": "What are you avoiding seeing?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.neptune_moon.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Neptune",
+      "body_b": "Moon",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Deep sensitivity to mood and atmosphere.",
+      "choice_point": "Whose mood is this?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.neptune_moon.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Neptune",
+      "body_b": "Moon",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Emotional confusion and escape.",
+      "choice_point": "What do you do to avoid feeling this?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.neptune_mercury.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Neptune",
+      "body_b": "Mercury",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Imaginative, intuitive thinking. Details blur.",
+      "choice_point": "What can you verify?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.neptune_mercury.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Neptune",
+      "body_b": "Mercury",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Misreading and wishful thinking.",
+      "choice_point": "What did you assume?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.neptune_venus.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Neptune",
+      "body_b": "Venus",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Romantic idealism and compassion.",
+      "choice_point": "Who is this person, apart from the idea?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.neptune_venus.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Neptune",
+      "body_b": "Venus",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Idealizing, then disappointment.",
+      "choice_point": "What did you overlook?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.neptune_mars.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Neptune",
+      "body_b": "Mars",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Drive that runs through imagination and is hard to direct.",
+      "choice_point": "What do you want to act on?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.neptune_mars.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Neptune",
+      "body_b": "Mars",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Passive, avoidant action.",
+      "choice_point": "What are you putting off?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.pluto_sun.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Pluto",
+      "body_b": "Sun",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Intense identity and repeated reinvention.",
+      "choice_point": "What are you ready to shed?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.pluto_sun.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Pluto",
+      "body_b": "Sun",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Power struggles, control, and crises that remake you.",
+      "choice_point": "Where are you fighting for control?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.pluto_moon.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Pluto",
+      "body_b": "Moon",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Intense emotions held deeply, and a need for emotional control.",
+      "choice_point": "What do you do when you cannot control it?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.pluto_moon.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Pluto",
+      "body_b": "Moon",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Emotional intensity, jealousy, or fear of abandonment.",
+      "choice_point": "What are you afraid to lose?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.pluto_mercury.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Pluto",
+      "body_b": "Mercury",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Penetrating, persuasive thinking.",
+      "choice_point": "Inform, or influence?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.pluto_mercury.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Pluto",
+      "body_b": "Mercury",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Obsessive thought and a need to be right.",
+      "choice_point": "What would happen if you let it go?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.pluto_venus.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Pluto",
+      "body_b": "Venus",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Intense, possessive love.",
+      "choice_point": "Closeness, or control?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.pluto_venus.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Pluto",
+      "body_b": "Venus",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Power struggles in love.",
+      "choice_point": "Who has the power here?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.pluto_mars.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Pluto",
+      "body_b": "Mars",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Enormous, focused drive, and a temper.",
+      "choice_point": "What is it for?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.pluto_mars.hard",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Pluto",
+      "body_b": "Mars",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Power conflicts and suppressed rage.",
+      "choice_point": "What are you fighting?",
+      "requires_birth_time": false,
+      "generational": true,
+      "interpretation_limits": [
+        "Orbs come from the calculation engine.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.asc_sun.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Ascendant",
+      "body_b": "Sun",
+      "variant": "conjunction",
+      "recognizable_behavior": "Your identity is visible. People see you as you are.",
+      "choice_point": "What do you do with being seen?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.asc_moon.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Ascendant",
+      "body_b": "Moon",
+      "variant": "conjunction",
+      "recognizable_behavior": "Your mood shows and you appear sensitive.",
+      "choice_point": "Let it show, or manage it?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.asc_mercury.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Ascendant",
+      "body_b": "Mercury",
+      "variant": "conjunction",
+      "recognizable_behavior": "You come across as quick and talkative.",
+      "choice_point": "Say it, or think first?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.asc_venus.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Ascendant",
+      "body_b": "Venus",
+      "variant": "conjunction",
+      "recognizable_behavior": "Charming and likable at first meeting.",
+      "choice_point": "Be liked, or be clear?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.asc_mars.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Ascendant",
+      "body_b": "Mars",
+      "variant": "conjunction",
+      "recognizable_behavior": "A direct, forceful presence.",
+      "choice_point": "Lead with energy, or with consideration?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.asc_jupiter.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Ascendant",
+      "body_b": "Jupiter",
+      "variant": "conjunction",
+      "recognizable_behavior": "A warm, optimistic presence.",
+      "choice_point": "Promise less, or deliver more?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.asc_saturn.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Ascendant",
+      "body_b": "Saturn",
+      "variant": "conjunction",
+      "recognizable_behavior": "A serious, reserved presence.",
+      "choice_point": "What would you show if you were not guarded?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.asc_uranus.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Ascendant",
+      "body_b": "Uranus",
+      "variant": "conjunction",
+      "recognizable_behavior": "A distinctive, unpredictable presence.",
+      "choice_point": "Be unpredictable, or be known?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.asc_neptune.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Ascendant",
+      "body_b": "Neptune",
+      "variant": "conjunction",
+      "recognizable_behavior": "A soft presence that is hard to pin down.",
+      "choice_point": "Who are you when nobody is reading you?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.asc_pluto.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Ascendant",
+      "body_b": "Pluto",
+      "variant": "conjunction",
+      "recognizable_behavior": "An intense presence.",
+      "choice_point": "What are you ready to shed?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.mc_sun.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Midheaven",
+      "body_b": "Sun",
+      "variant": "conjunction",
+      "recognizable_behavior": "Your public role is central to your identity.",
+      "choice_point": "Is this who you are, or what you do?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.mc_moon.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Midheaven",
+      "body_b": "Moon",
+      "variant": "conjunction",
+      "recognizable_behavior": "Your emotional life is on display through work.",
+      "choice_point": "How much of what you feel do you carry into work?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.mc_mercury.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Midheaven",
+      "body_b": "Mercury",
+      "variant": "conjunction",
+      "recognizable_behavior": "You are known for how you talk and think.",
+      "choice_point": "What do you want to be known for saying?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.mc_venus.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Midheaven",
+      "body_b": "Venus",
+      "variant": "conjunction",
+      "recognizable_behavior": "You are liked in public. Work may involve beauty, relationships, or money.",
+      "choice_point": "Approval, or respect?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.mc_mars.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Midheaven",
+      "body_b": "Mars",
+      "variant": "conjunction",
+      "recognizable_behavior": "Ambitious and driven to lead.",
+      "choice_point": "Is this ambition yours?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.mc_jupiter.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Midheaven",
+      "body_b": "Jupiter",
+      "variant": "conjunction",
+      "recognizable_behavior": "Career benefits from vision and opportunity.",
+      "choice_point": "Does the role fit, or only look big?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.mc_saturn.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Midheaven",
+      "body_b": "Saturn",
+      "variant": "conjunction",
+      "recognizable_behavior": "Career is a long build and carries pressure.",
+      "choice_point": "Is the weight actually yours?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.mc_uranus.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Midheaven",
+      "body_b": "Uranus",
+      "variant": "conjunction",
+      "recognizable_behavior": "An unconventional career with a need for independence.",
+      "choice_point": "What would you do if no boss set the terms?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.mc_neptune.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Midheaven",
+      "body_b": "Neptune",
+      "variant": "conjunction",
+      "recognizable_behavior": "Unclear career direction, or a public image that is hard to define.",
+      "choice_point": "What do you actually want to do?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.angle.mc_pluto.conjunction",
+      "version": "9.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "angle_conjunction",
+      "body_a": "Midheaven",
+      "body_b": "Pluto",
+      "variant": "conjunction",
+      "recognizable_behavior": "A strong drive for authority and public impact.",
+      "choice_point": "What do you want power for?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "Planet within orb of an angle. Requires reliable birth time. The Ascendant and Midheaven move fast, so orbs are sensitive to birth time."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    }
+  ]
+}

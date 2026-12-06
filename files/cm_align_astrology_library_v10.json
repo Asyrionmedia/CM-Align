@@ -1,0 +1,2043 @@
+{
+  "library": "CM Align Astrology Library",
+  "section": "v10 Personal transits, returns, Sun ingresses, eclipses, inner planets in sign",
+  "version": "10.0.0",
+  "status": "approved",
+  "meta": {
+    "not_written": [
+      "Moon aspects to natal planets (daily personal transits).",
+      "Eclipses in the user's own house or on a natal planet.",
+      "Transits of Saturn, Jupiter and the outer planets through signs, as general sky entries.",
+      "Nodes, Chiron, and Lilith."
+    ],
+    "note": "Slow-planet transits only cover the Sun, Moon, Ascendant and Midheaven, and Jupiter is the only planet with flowing variants. Uranus, Neptune, and Pluto transits are generational in timing but personal in effect. A missing entry shows nothing."
+  },
+  "entries": [
+    {
+      "id": "transit.saturn_to_natal_sun.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Saturn",
+      "natal": "Sun",
+      "variant": "conjunction",
+      "title": "Saturn conjunction natal Sun",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "A period of responsibility and reality checks around identity. The work asked of you is serious.",
+      "choice_point": "What are you willing to commit to?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.saturn_to_natal_sun.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Saturn",
+      "natal": "Sun",
+      "variant": "hard",
+      "title": "Saturn square or opposition natal Sun",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Pressure and doubt around who you are. Obligations feel heavy.",
+      "choice_point": "What is real, and what is fear?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.saturn_to_natal_moon.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Saturn",
+      "natal": "Moon",
+      "variant": "conjunction",
+      "title": "Saturn conjunction natal Moon",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Emotional needs are tested. You may feel alone or burdened.",
+      "choice_point": "What support are you not asking for?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.saturn_to_natal_moon.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Saturn",
+      "natal": "Moon",
+      "variant": "hard",
+      "title": "Saturn square or opposition natal Moon",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Low mood and emotional restriction. Duties crowd out feeling.",
+      "choice_point": "What needs rest?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.saturn_to_natal_asc.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Saturn",
+      "natal": "Ascendant",
+      "variant": "conjunction",
+      "title": "Saturn conjunction natal Ascendant",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Your approach and image get restructured. You feel more serious.",
+      "choice_point": "What do you want to present?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.saturn_to_natal_asc.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Saturn",
+      "natal": "Ascendant",
+      "variant": "hard",
+      "title": "Saturn square or opposition natal Ascendant",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Pressure around how you show up.",
+      "choice_point": "What are you carrying that is not yours?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.saturn_to_natal_mc.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Saturn",
+      "natal": "Midheaven",
+      "variant": "conjunction",
+      "title": "Saturn conjunction natal Midheaven",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Career responsibility increases. Reputation is built or tested.",
+      "choice_point": "What do you want your work to be?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.saturn_to_natal_mc.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Saturn",
+      "natal": "Midheaven",
+      "variant": "hard",
+      "title": "Saturn square or opposition natal Midheaven",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Career pressure and doubt. Authority is tested.",
+      "choice_point": "What is the demand, and what is yours to meet?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_sun.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Sun",
+      "variant": "conjunction",
+      "title": "Jupiter conjunction natal Sun",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Expansion and opportunity around identity. Confidence rises.",
+      "choice_point": "What are you ready to grow into?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_sun.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Sun",
+      "variant": "hard",
+      "title": "Jupiter square or opposition natal Sun",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Overreach and overconfidence.",
+      "choice_point": "What can you take on without overpromising?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_sun.flowing",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Sun",
+      "variant": "flowing",
+      "title": "Jupiter trine or sextile natal Sun",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Ease and goodwill.",
+      "choice_point": "What will you do with the opening?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_moon.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Moon",
+      "variant": "conjunction",
+      "title": "Jupiter conjunction natal Moon",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Emotional openness and generosity.",
+      "choice_point": "What do you want more of?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_moon.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Moon",
+      "variant": "hard",
+      "title": "Jupiter square or opposition natal Moon",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Emotional excess, or overpromising.",
+      "choice_point": "What are you inflating?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_moon.flowing",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Moon",
+      "variant": "flowing",
+      "title": "Jupiter trine or sextile natal Moon",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "A softer, more hopeful mood.",
+      "choice_point": "Who can you share this with?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_asc.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Ascendant",
+      "variant": "conjunction",
+      "title": "Jupiter conjunction natal Ascendant",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "A fresh start in how you present.",
+      "choice_point": "What do you want to begin?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_asc.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Ascendant",
+      "variant": "hard",
+      "title": "Jupiter square or opposition natal Ascendant",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Overexposure, and saying yes too often.",
+      "choice_point": "What is one yes too many?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_asc.flowing",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Ascendant",
+      "variant": "flowing",
+      "title": "Jupiter trine or sextile natal Ascendant",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Visibility and ease.",
+      "choice_point": "Who do you want to meet?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_mc.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Midheaven",
+      "variant": "conjunction",
+      "title": "Jupiter conjunction natal Midheaven",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Career opportunity and visibility.",
+      "choice_point": "Which opportunity fits?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_mc.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Midheaven",
+      "variant": "hard",
+      "title": "Jupiter square or opposition natal Midheaven",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Overcommitting at work.",
+      "choice_point": "What is the cost of that yes?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.jupiter_to_natal_mc.flowing",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Jupiter",
+      "natal": "Midheaven",
+      "variant": "flowing",
+      "title": "Jupiter trine or sextile natal Midheaven",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Career support and good timing.",
+      "choice_point": "What would you start now?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.uranus_to_natal_sun.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Uranus",
+      "natal": "Sun",
+      "variant": "conjunction",
+      "title": "Uranus conjunction natal Sun",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "A period of breaking pattern. Restlessness and change around identity.",
+      "choice_point": "What are you ready to change?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.uranus_to_natal_sun.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Uranus",
+      "natal": "Sun",
+      "variant": "hard",
+      "title": "Uranus square or opposition natal Sun",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Disruption and a push away from routine.",
+      "choice_point": "What are you resisting changing?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.uranus_to_natal_moon.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Uranus",
+      "natal": "Moon",
+      "variant": "conjunction",
+      "title": "Uranus conjunction natal Moon",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Emotional restlessness and sudden shifts in home or comfort.",
+      "choice_point": "What needs to move?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.uranus_to_natal_moon.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Uranus",
+      "natal": "Moon",
+      "variant": "hard",
+      "title": "Uranus square or opposition natal Moon",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "An unsettled mood.",
+      "choice_point": "What is unsettled?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.uranus_to_natal_asc.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Uranus",
+      "natal": "Ascendant",
+      "variant": "conjunction",
+      "title": "Uranus conjunction natal Ascendant",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Your image and approach change suddenly.",
+      "choice_point": "Who do you want to be seen as?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.uranus_to_natal_asc.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Uranus",
+      "natal": "Ascendant",
+      "variant": "hard",
+      "title": "Uranus square or opposition natal Ascendant",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Sudden shifts in how you present.",
+      "choice_point": "What no longer fits?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.uranus_to_natal_mc.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Uranus",
+      "natal": "Midheaven",
+      "variant": "conjunction",
+      "title": "Uranus conjunction natal Midheaven",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Career disruption or a change of direction.",
+      "choice_point": "What direction do you want?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.uranus_to_natal_mc.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Uranus",
+      "natal": "Midheaven",
+      "variant": "hard",
+      "title": "Uranus square or opposition natal Midheaven",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Sudden shifts at work.",
+      "choice_point": "What would you do if the structure changed?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.neptune_to_natal_sun.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Neptune",
+      "natal": "Sun",
+      "variant": "conjunction",
+      "title": "Neptune conjunction natal Sun",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Fog around identity and direction, with idealism.",
+      "choice_point": "What is clear?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.neptune_to_natal_sun.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Neptune",
+      "natal": "Sun",
+      "variant": "hard",
+      "title": "Neptune square or opposition natal Sun",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Confusion and disillusion.",
+      "choice_point": "What are you not seeing?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.neptune_to_natal_moon.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Neptune",
+      "natal": "Moon",
+      "variant": "conjunction",
+      "title": "Neptune conjunction natal Moon",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Heightened sensitivity and emotional porousness.",
+      "choice_point": "Whose feeling is this?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.neptune_to_natal_moon.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Neptune",
+      "natal": "Moon",
+      "variant": "hard",
+      "title": "Neptune square or opposition natal Moon",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Emotional confusion and escape.",
+      "choice_point": "What are you avoiding feeling?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.neptune_to_natal_asc.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Neptune",
+      "natal": "Ascendant",
+      "variant": "conjunction",
+      "title": "Neptune conjunction natal Ascendant",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Your image blurs and you adapt to others.",
+      "choice_point": "Who are you apart from them?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.neptune_to_natal_asc.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Neptune",
+      "natal": "Ascendant",
+      "variant": "hard",
+      "title": "Neptune square or opposition natal Ascendant",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Unclear boundaries.",
+      "choice_point": "Where do you stop?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.neptune_to_natal_mc.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Neptune",
+      "natal": "Midheaven",
+      "variant": "conjunction",
+      "title": "Neptune conjunction natal Midheaven",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Career direction is unclear or idealistic.",
+      "choice_point": "What do you want to do?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.neptune_to_natal_mc.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Neptune",
+      "natal": "Midheaven",
+      "variant": "hard",
+      "title": "Neptune square or opposition natal Midheaven",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Disillusion at work.",
+      "choice_point": "What is real about this job?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.pluto_to_natal_sun.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Pluto",
+      "natal": "Sun",
+      "variant": "conjunction",
+      "title": "Pluto conjunction natal Sun",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "A deep restructuring of identity. You let go of old versions of yourself.",
+      "choice_point": "What are you ready to let go of?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.pluto_to_natal_sun.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Pluto",
+      "natal": "Sun",
+      "variant": "hard",
+      "title": "Pluto square or opposition natal Sun",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Power struggles and pressure to change.",
+      "choice_point": "What is the struggle really about?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.pluto_to_natal_moon.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Pluto",
+      "natal": "Moon",
+      "variant": "conjunction",
+      "title": "Pluto conjunction natal Moon",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Deep emotional change. Old feelings surface.",
+      "choice_point": "What are you finally feeling?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.pluto_to_natal_moon.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Pluto",
+      "natal": "Moon",
+      "variant": "hard",
+      "title": "Pluto square or opposition natal Moon",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Emotional intensity and control issues.",
+      "choice_point": "What are you trying to control?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.pluto_to_natal_asc.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Pluto",
+      "natal": "Ascendant",
+      "variant": "conjunction",
+      "title": "Pluto conjunction natal Ascendant",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "A complete change in how you present.",
+      "choice_point": "What do you want to be seen as?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.pluto_to_natal_asc.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Pluto",
+      "natal": "Ascendant",
+      "variant": "hard",
+      "title": "Pluto square or opposition natal Ascendant",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Pressure to change how you show up.",
+      "choice_point": "What are you shedding?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.pluto_to_natal_mc.conjunction",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Pluto",
+      "natal": "Midheaven",
+      "variant": "conjunction",
+      "title": "Pluto conjunction natal Midheaven",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "A deep career change. Authority is tested.",
+      "choice_point": "What do you want power for?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.pluto_to_natal_mc.hard",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "slow_transit",
+      "transiting": "Pluto",
+      "natal": "Midheaven",
+      "variant": "hard",
+      "title": "Pluto square or opposition natal Midheaven",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "duration": "Weeks to months, and may repeat if the planet turns retrograde",
+      "the_read": "Power struggles at work.",
+      "choice_point": "What is the power dynamic?",
+      "requires_birth_time": true,
+      "interpretation_limits": [
+        "A theme, not a prediction. Orbs come from the engine."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.return.saturn",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "return",
+      "title": "Saturn return",
+      "trigger": "Transiting Saturn conjunct natal Saturn, about every 29 years",
+      "duration": "Roughly 1 to 2 years around three exact hits",
+      "the_read": "A reckoning with the structures you built. What lasted, and what did not.",
+      "choice_point": "What are you willing to keep building?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.return.jupiter",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "return",
+      "title": "Jupiter return",
+      "trigger": "Transiting Jupiter conjunct natal Jupiter, about every 12 years",
+      "duration": "Several weeks to months",
+      "the_read": "A new cycle of growth and opportunity begins.",
+      "choice_point": "What do you want to grow?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.aries",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Aries",
+      "trigger": "Transiting Sun enters Aries",
+      "duration": "About 30 days",
+      "the_read": "A season of starting and deciding. Energy runs ahead of planning.",
+      "choice_point": "What are you starting, and what are you finishing first?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.taurus",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Taurus",
+      "trigger": "Transiting Sun enters Taurus",
+      "duration": "About 30 days",
+      "the_read": "A season of slowing down and building what lasts.",
+      "choice_point": "What is worth the time?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.gemini",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Gemini",
+      "trigger": "Transiting Sun enters Gemini",
+      "duration": "About 30 days",
+      "the_read": "A season of talking, learning, and moving between things.",
+      "choice_point": "What deserves your attention?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.cancer",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Cancer",
+      "trigger": "Transiting Sun enters Cancer",
+      "duration": "About 30 days",
+      "the_read": "A season of home, family, and emotional safety.",
+      "choice_point": "Who do you need to look after, including yourself?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.leo",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Leo",
+      "trigger": "Transiting Sun enters Leo",
+      "duration": "About 30 days",
+      "the_read": "A season of visibility, creativity, and pride.",
+      "choice_point": "What do you want to be seen for?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.virgo",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Virgo",
+      "trigger": "Transiting Sun enters Virgo",
+      "duration": "About 30 days",
+      "the_read": "A season of work, details, and fixing.",
+      "choice_point": "What needs organizing, and what needs rest?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.libra",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Libra",
+      "trigger": "Transiting Sun enters Libra",
+      "duration": "About 30 days",
+      "the_read": "A season of relationships, balance, and decisions that involve other people.",
+      "choice_point": "What are you weighing too long?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.scorpio",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Scorpio",
+      "trigger": "Transiting Sun enters Scorpio",
+      "duration": "About 30 days",
+      "the_read": "A season of depth, privacy, and what sits under the surface.",
+      "choice_point": "What are you ready to look at?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.sagittarius",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Sagittarius",
+      "trigger": "Transiting Sun enters Sagittarius",
+      "duration": "About 30 days",
+      "the_read": "A season of movement, belief, and wanting more room.",
+      "choice_point": "What do you want more space for?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.capricorn",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Capricorn",
+      "trigger": "Transiting Sun enters Capricorn",
+      "duration": "About 30 days",
+      "the_read": "A season of structure, ambition, and responsibility.",
+      "choice_point": "What deserves your discipline?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.aquarius",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Aquarius",
+      "trigger": "Transiting Sun enters Aquarius",
+      "duration": "About 30 days",
+      "the_read": "A season of ideas, community, and stepping back to see the whole.",
+      "choice_point": "Who do you want around you?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.sun_ingress.pisces",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "sun_ingress",
+      "title": "Sun enters Pisces",
+      "trigger": "Transiting Sun enters Pisces",
+      "duration": "About 30 days",
+      "the_read": "A season of rest, imagination, and sensitivity.",
+      "choice_point": "What do you need to let go of?",
+      "check_in": "What did this season ask of me this week?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.eclipse.solar",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "eclipse",
+      "title": "Solar eclipse",
+      "trigger": "Solar eclipse",
+      "duration": "Themes can run weeks to months",
+      "the_read": "A new beginning with a push. Changes tend to arrive quickly and settle slowly.",
+      "choice_point": "What are you ready to begin?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Do not claim an eclipse causes specific events."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.eclipse.lunar",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "eclipse",
+      "title": "Lunar eclipse",
+      "trigger": "Lunar eclipse",
+      "duration": "Themes can run weeks to months",
+      "the_read": "A revelation or an ending. What has been building becomes visible.",
+      "choice_point": "What are you ready to release?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Do not claim an eclipse causes specific events."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.aries",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Aries",
+      "trigger": "Transiting Mercury in Aries",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Thinking and talking get faster and blunter.",
+      "choice_point": "Say it fast, or say it right?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.taurus",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Taurus",
+      "trigger": "Transiting Mercury in Taurus",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Thinking slows and gets practical.",
+      "choice_point": "Is this settled, or only stubborn?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.gemini",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Gemini",
+      "trigger": "Transiting Mercury in Gemini",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Talk and information pick up speed.",
+      "choice_point": "Which message matters?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.cancer",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Cancer",
+      "trigger": "Transiting Mercury in Cancer",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Thoughts follow feelings.",
+      "choice_point": "Is this fact, or mood?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.leo",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Leo",
+      "trigger": "Transiting Mercury in Leo",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Communication gets confident and dramatic.",
+      "choice_point": "What are you saying for the audience?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.virgo",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Virgo",
+      "trigger": "Transiting Mercury in Virgo",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Thinking turns precise and critical.",
+      "choice_point": "Fix it, or let it be?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.libra",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Libra",
+      "trigger": "Transiting Mercury in Libra",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Talk turns diplomatic and indecisive.",
+      "choice_point": "What did you not say?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.scorpio",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Scorpio",
+      "trigger": "Transiting Mercury in Scorpio",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Thinking goes deep and suspicious.",
+      "choice_point": "What are you reading into things?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.sagittarius",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Sagittarius",
+      "trigger": "Transiting Mercury in Sagittarius",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Big ideas and blunt talk.",
+      "choice_point": "What did you state as fact?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.capricorn",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Capricorn",
+      "trigger": "Transiting Mercury in Capricorn",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Thinking is practical and serious.",
+      "choice_point": "Is this planning, or dread?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.aquarius",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Aquarius",
+      "trigger": "Transiting Mercury in Aquarius",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Ideas turn original and detached.",
+      "choice_point": "Who needs to hear this?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mercury_sign.pisces",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mercury in Pisces",
+      "trigger": "Transiting Mercury in Pisces",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Thinking turns intuitive and vague.",
+      "choice_point": "What did you not check?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.aries",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Aries",
+      "trigger": "Transiting Venus in Aries",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Attraction runs hot and direct.",
+      "choice_point": "Want, or just chase?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.taurus",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Taurus",
+      "trigger": "Transiting Venus in Taurus",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Comfort, pleasure, and loyalty come forward.",
+      "choice_point": "Is this comfort, or inertia?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.gemini",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Gemini",
+      "trigger": "Transiting Venus in Gemini",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Connection runs on conversation and flirtation.",
+      "choice_point": "Light, or deep?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.cancer",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Cancer",
+      "trigger": "Transiting Venus in Cancer",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Affection turns protective and sensitive.",
+      "choice_point": "Ask, or hope?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.leo",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Leo",
+      "trigger": "Transiting Venus in Leo",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Warmth and showing off.",
+      "choice_point": "Say it, or perform it?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.virgo",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Virgo",
+      "trigger": "Transiting Venus in Virgo",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Love shows up as help and criticism.",
+      "choice_point": "Help, or fix?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.libra",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Libra",
+      "trigger": "Transiting Venus in Libra",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Harmony and fairness matter most.",
+      "choice_point": "What do you want that you are not asking for?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.scorpio",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Scorpio",
+      "trigger": "Transiting Venus in Scorpio",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Intensity and possessiveness in attachments.",
+      "choice_point": "Ask, or test?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.sagittarius",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Sagittarius",
+      "trigger": "Transiting Venus in Sagittarius",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Freedom and adventure in connection.",
+      "choice_point": "Stay, or leave an exit?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.capricorn",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Capricorn",
+      "trigger": "Transiting Venus in Capricorn",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Commitment and seriousness in love and money.",
+      "choice_point": "Show up with effort, or with warmth?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.aquarius",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Aquarius",
+      "trigger": "Transiting Venus in Aquarius",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Friendship and distance.",
+      "choice_point": "Closer, or further?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.venus_sign.pisces",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Venus in Pisces",
+      "trigger": "Transiting Venus in Pisces",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Idealizing and compassion.",
+      "choice_point": "See the person, or the idea?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.aries",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Aries",
+      "trigger": "Transiting Mars in Aries",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Drive is high and impatient.",
+      "choice_point": "Push, or pick the moment?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.taurus",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Taurus",
+      "trigger": "Transiting Mars in Taurus",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Slow, steady effort and stubbornness.",
+      "choice_point": "Is holding firm working?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.gemini",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Gemini",
+      "trigger": "Transiting Mars in Gemini",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Energy scatters across tasks and arguments.",
+      "choice_point": "Which one task?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.cancer",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Cancer",
+      "trigger": "Transiting Mars in Cancer",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Anger turns indirect and protective.",
+      "choice_point": "Say it, or sulk?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.leo",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Leo",
+      "trigger": "Transiting Mars in Leo",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Confident, proud action.",
+      "choice_point": "Win, or learn?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.virgo",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Virgo",
+      "trigger": "Transiting Mars in Virgo",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Effort goes into details and fixing.",
+      "choice_point": "Is this work, or worry?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.libra",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Libra",
+      "trigger": "Transiting Mars in Libra",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Conflict is avoided, then builds up.",
+      "choice_point": "Raise it now?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.scorpio",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Scorpio",
+      "trigger": "Transiting Mars in Scorpio",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Focused, intense drive, and grudges.",
+      "choice_point": "Settle, or hold?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.sagittarius",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Sagittarius",
+      "trigger": "Transiting Mars in Sagittarius",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Restless action and overextension.",
+      "choice_point": "Is this room, or escape?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.capricorn",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Capricorn",
+      "trigger": "Transiting Mars in Capricorn",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Disciplined, strategic effort.",
+      "choice_point": "What are you controlling?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.aquarius",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Aquarius",
+      "trigger": "Transiting Mars in Aquarius",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Drive for independence and causes.",
+      "choice_point": "Principle, or reaction?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "transit.mars_sign.pisces",
+      "version": "10.0.0",
+      "status": "approved",
+      "context": "transit",
+      "type": "inner_planet_sign",
+      "title": "Mars in Pisces",
+      "trigger": "Transiting Mars in Pisces",
+      "duration": "Varies. The engine calculates it.",
+      "the_read": "Drive is low and indirect.",
+      "choice_point": "Act now, or wait until it is urgent?",
+      "requires_birth_time": false,
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    }
+  ]
+}

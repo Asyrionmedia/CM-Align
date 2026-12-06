@@ -1,0 +1,624 @@
+{
+  "library": "CM Align Astrology Library",
+  "section": "v4 Aspects among Sun, Moon, Mercury, Venus, Mars",
+  "version": "4.0.0",
+  "status": "approved",
+  "note": "Sun-Mercury and Sun-Venus: conjunction only. Mercury-Venus: conjunction and sextile only.",
+  "entries": [
+    {
+      "id": "natal.aspect.sun_moon.conjunction",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Sun",
+      "body_b": "Moon",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "What you want and what you need are the same thing, so you rarely feel split. You may not notice when someone else needs something different.",
+      "choice_point": "Do you notice when someone needs something different from you?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.sun_moon.hard",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Sun",
+      "body_b": "Moon",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Identity and emotional needs pull apart. What you want to be and what you need to feel safe disagree.",
+      "choice_point": "Which one are you overriding?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.sun_moon.flowing",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Sun",
+      "body_b": "Moon",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Identity and needs cooperate. You tend to feel at home in yourself, which can make effort feel optional.",
+      "choice_point": "What comes easily that you have not developed?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.sun_mercury.conjunction",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Sun",
+      "body_b": "Mercury",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Your thinking and your identity are tied together. Being wrong feels personal.",
+      "choice_point": "Can you change your mind without feeling smaller?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.sun_venus.conjunction",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Sun",
+      "body_b": "Venus",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Your sense of self is tied to being liked and to what you value.",
+      "choice_point": "Do you want to be liked, or to be known?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.sun_mars.conjunction",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Sun",
+      "body_b": "Mars",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Identity and drive are fused. You are what you do, and you rarely wait.",
+      "choice_point": "What would you do if resting did not feel like losing?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.sun_mars.hard",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Sun",
+      "body_b": "Mars",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Your will and your drive fight each other, or other people. The energy is strong and the direction is uncertain.",
+      "choice_point": "Where is your force going, and is that where you want it?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.sun_mars.flowing",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Sun",
+      "body_b": "Mars",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Drive supports identity. You act on who you are without much internal resistance.",
+      "choice_point": "What are you not testing because it comes easily?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.moon_mercury.conjunction",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Moon",
+      "body_b": "Mercury",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "You think what you feel. Thoughts and moods are hard to separate.",
+      "choice_point": "Is this a thought, or a mood?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.moon_mercury.hard",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Moon",
+      "body_b": "Mercury",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Your head and your feelings disagree. You say one thing and feel another.",
+      "choice_point": "Which one do you trust today?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.moon_mercury.flowing",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Moon",
+      "body_b": "Mercury",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "You can put feelings into words, and people find it easy to talk to you about hard things.",
+      "choice_point": "Who needs you to listen, not explain?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.moon_venus.conjunction",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Moon",
+      "body_b": "Venus",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Emotional needs and affections are one thing. You need to feel loved to feel okay.",
+      "choice_point": "Do you need to be loved, or to be chosen?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.moon_venus.hard",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Moon",
+      "body_b": "Venus",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "What you need and what you pursue in love do not match.",
+      "choice_point": "What do you need that you are not asking for?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.moon_venus.flowing",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Moon",
+      "body_b": "Venus",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Affection comes easily and you settle into relationships.",
+      "choice_point": "Are you comfortable, or complacent?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.moon_mars.conjunction",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Moon",
+      "body_b": "Mars",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Feeling and reacting are the same event. Emotion goes straight into action.",
+      "choice_point": "What changes if you wait ten minutes?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.moon_mars.hard",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Moon",
+      "body_b": "Mars",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Feelings provoke anger, or anger provokes feelings. Mood and conflict feed each other.",
+      "choice_point": "What is the feeling under the anger?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.moon_mars.flowing",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Moon",
+      "body_b": "Mars",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "You act on your feelings with some control. You can say what you need and follow through.",
+      "choice_point": "What are you willing to ask for?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.mercury_venus.conjunction",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Mercury",
+      "body_b": "Venus",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Your words are charming and you want agreement.",
+      "choice_point": "Are you persuading, or informing?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.mercury_venus.flowing",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Mercury",
+      "body_b": "Venus",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "You speak and write with ease and tact.",
+      "choice_point": "What are you not saying because it would be less pleasant?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.mercury_mars.conjunction",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Mercury",
+      "body_b": "Mars",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "You think and speak fast and sharply.",
+      "choice_point": "Is this the point, or the win?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.mercury_mars.hard",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Mercury",
+      "body_b": "Mars",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "Argument. Your thinking triggers your temper, or the reverse.",
+      "choice_point": "What would you say if you were not trying to win?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.mercury_mars.flowing",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Mercury",
+      "body_b": "Mars",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Quick, decisive thinking. You can argue well and still listen.",
+      "choice_point": "What are you using this for?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.venus_mars.conjunction",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Venus",
+      "body_b": "Mars",
+      "variant": "conjunction",
+      "aspects_covered": [
+        "conjunction"
+      ],
+      "recognizable_behavior": "Desire and affection are bound together. You go after what you want.",
+      "choice_point": "Are you pursuing what you want, or what is available?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.venus_mars.hard",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Venus",
+      "body_b": "Mars",
+      "variant": "hard",
+      "aspects_covered": [
+        "square",
+        "opposition"
+      ],
+      "recognizable_behavior": "What you want and what you value pull against each other.",
+      "choice_point": "Do you want what you value?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    },
+    {
+      "id": "natal.aspect.venus_mars.flowing",
+      "version": "4.0.0",
+      "status": "approved",
+      "context": "natal",
+      "type": "aspect",
+      "body_a": "Venus",
+      "body_b": "Mars",
+      "variant": "flowing",
+      "aspects_covered": [
+        "trine",
+        "sextile"
+      ],
+      "recognizable_behavior": "Attraction and affection work together. You show what you want gracefully.",
+      "choice_point": "Do you say what you want, or let it show?",
+      "requires_birth_time": false,
+      "interpretation_limits": [
+        "Orbs and exact aspect detection come from the calculation engine, not this file.",
+        "Single aspect only. Not a diagnosis or prediction."
+      ],
+      "editorial_review": {
+        "symbolism_checked": false,
+        "voice_approved": true
+      }
+    }
+  ]
+}
